@@ -160,6 +160,26 @@
       "summary": "The authors built CoMeDA, a web platform for analysing 16S rRNA and ITS amplicon metabarcoding data that treats compositional structure and batch effects together instead of as separate steps. It accepts raw FASTQ files or pre-classified taxa tables, estimates zeros probabilistically, and applies a centered log-ratio transformation before an automated batch correction step that removes technical variation while keeping biological signal. From that corrected table it runs diversity with compositionally appropriate metrics, differential abundance with effect sizes, co-occurrence networks, and functional prediction for bacteria and fungi, and adds a split-CLR transform for comparing across datasets. Using simulated data, a mock community with known composition, and three published multi-cohort datasets, the authors show the pipeline recovers expected diversity and differential abundance patterns while correcting for batch.",
       "why": "This is relevant to your compositional and longitudinal microbiome statistics chapter. Your amplicon samples come from different transfer cycles and likely different sequencing runs, which is exactly the batch effect problem CoMeDA is built to handle before you run Shannon diversity, Bray-Curtis, PCoA or PERMANOVA. The platform's default of centered log-ratio transformation plus batch correction, rather than correcting cycle and treatment effects separately, gives you a concrete pipeline to compare against rarefaction, which last week's paper argued still controls for uneven sequencing depth better than CLR-based methods. Running both approaches on your own cycle-by-cycle 16S data, and checking whether your selection-regime and water-treatment effects hold under each, would be a direct and citable sensitivity check for your methods chapter, and the differential-abundance-with-effect-size output is useful for reporting which bacteria differ between your light and water treatments.",
       "added_by": "routine"
+    },
+    {
+      "week": "2026-11-16",
+      "title": "Breaking through the dark side: microbial help for invading shady forests",
+      "authors": "Víctor M. Escobedo, Cristian Torres-Díaz, Marco A. Molina-Montenegro",
+      "journal": "Oikos",
+      "year": 2026,
+      "published": "2026-09-30",
+      "doi": "10.1002/oik.12312",
+      "tags": [
+        "light stress",
+        "phenotypic plasticity",
+        "microbiome manipulation",
+        "functional validation",
+        "host-mediated selection"
+      ],
+      "read_minutes": 15,
+      "summary": "This study tests whether a plant's seed-borne microbiome helps it establish in deeply shaded, light-limited habitats. Working with the invasive weed Taraxacum officinale across a Chilean coastal forest (open matrix, edge, and closed-canopy core), the authors transplanted plants with an intact microbiome or a reduced one, then tracked field survival and measured functional and performance traits (height, specific leaf area, a shade-response gene, photosynthesis, biomass, flowering) under simulated core and matrix light conditions in a greenhouse. Plants with the intact microbiome survived far better in the shaded forest core, while those with the reduced microbiome declined sharply. The intact-microbiome plants also showed greater plasticity in functional traits while keeping stable performance across light environments, and that plasticity tracked field survival. The authors conclude the microbiome supports a jack-and-master plasticity strategy for establishing under severe light limitation.",
+      "why": "This gives you a concrete way to think about your light and combined light by water treatments. The authors manipulated the microbiome directly, intact versus reduced, rather than only correlating microbiome composition with plant outcome, which is the kind of functional validation you have asked for help designing for your own selection lines. It also suggests you look beyond biomass and tissue moisture to plasticity itself, how much a trait shifts across your light and water levels, since the microbiome effect here showed up mainly in trait plasticity and survival rather than in a single performance number. For your combined light and water stress cycles, it is worth testing whether the alfalfa microbiome buffers or amplifies trait plasticity, and whether that plasticity, not just mean biomass, is what separates your selection regimes and explains non-additive responses to combined stress.",
+      "added_by": "routine"
     }
   ],
   "classics": [
