@@ -180,6 +180,26 @@
       "summary": "This study tests whether a plant's seed-borne microbiome helps it establish in deeply shaded, light-limited habitats. Working with the invasive weed Taraxacum officinale across a Chilean coastal forest (open matrix, edge, and closed-canopy core), the authors transplanted plants with an intact microbiome or a reduced one, then tracked field survival and measured functional and performance traits (height, specific leaf area, a shade-response gene, photosynthesis, biomass, flowering) under simulated core and matrix light conditions in a greenhouse. Plants with the intact microbiome survived far better in the shaded forest core, while those with the reduced microbiome declined sharply. The intact-microbiome plants also showed greater plasticity in functional traits while keeping stable performance across light environments, and that plasticity tracked field survival. The authors conclude the microbiome supports a jack-and-master plasticity strategy for establishing under severe light limitation.",
       "why": "This gives you a concrete way to think about your light and combined light by water treatments. The authors manipulated the microbiome directly, intact versus reduced, rather than only correlating microbiome composition with plant outcome, which is the kind of functional validation you have asked for help designing for your own selection lines. It also suggests you look beyond biomass and tissue moisture to plasticity itself, how much a trait shifts across your light and water levels, since the microbiome effect here showed up mainly in trait plasticity and survival rather than in a single performance number. For your combined light and water stress cycles, it is worth testing whether the alfalfa microbiome buffers or amplifies trait plasticity, and whether that plasticity, not just mean biomass, is what separates your selection regimes and explains non-additive responses to combined stress.",
       "added_by": "routine"
+    },
+    {
+      "week": "2026-11-23",
+      "title": "Phenotypic and Molecular Characterization of Nodule-Associated Bacterial Isolates from Medicago sativa and Their Growth Response Under Drought Stress",
+      "authors": "Khaoula Habbadi, Hiba Yahyaoui, Rachid Aboutayeb, Nizar Battas, Salma El Iraqui, Faical Aoujil, Ilyass Maafa, Jamila Bouarda, Aziz Aziz, Majida Hafidi, Khalid Azim",
+      "journal": "Plants",
+      "year": 2026,
+      "published": "2026-11-18",
+      "doi": "10.3390/plants15223611",
+      "tags": [
+        "alfalfa",
+        "drought",
+        "nodulation",
+        "sinorhizobium meliloti",
+        "bioinoculants"
+      ],
+      "read_minutes": 20,
+      "summary": "The authors isolated nodule-associated bacteria from alfalfa grown in two Moroccan agroecological regions, recovering 56 isolates and narrowing these to six after morphological and pathogenicity screening. 16S rRNA sequencing identified most isolates as Sinorhizobium, closest match S. meliloti, with one Lysobacter isolate not typical of nodules. In a greenhouse experiment with three irrigation regimes (100, 66 and 33% field capacity), water availability was by far the strongest driver of plant height, branch number and leaf production. Bacterial inoculation on its own did not produce a statistically significant effect, and no inoculated treatment differed significantly from the uninoculated control once the authors corrected for multiple comparisons, though several S. meliloti strains showed a numerical growth advantage under the most severe drought. The authors present this as preliminary baseline data pointing to candidate strains for further testing.",
+      "why": "This paper runs almost the same design as your water-availability treatments: discrete irrigation levels as percent of field capacity, applied to the same host species, with growth traits as the outcome. It is a useful calibration point for how big a water effect to expect relative to a bacterial one in alfalfa, since here the irrigation regime swamped any inoculation effect, and it is a caution about underpowered inoculation trials, since their strain comparisons lost significance after correcting for multiplicity with a small number of isolates and replicates. It also bears directly on your fifth question, since the isolates are S. meliloti recovered from nodules under field drought, giving you a set of regionally sourced strains and a drought phenotyping protocol you could compare against what persists in your own transfer cycles, and a reminder to plan replication and correction up front if you want to claim a strain-level drought effect on nodulation in your own chapters.",
+      "added_by": "routine"
     }
   ],
   "classics": [
