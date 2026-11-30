@@ -200,6 +200,26 @@
       "summary": "The authors isolated nodule-associated bacteria from alfalfa grown in two Moroccan agroecological regions, recovering 56 isolates and narrowing these to six after morphological and pathogenicity screening. 16S rRNA sequencing identified most isolates as Sinorhizobium, closest match S. meliloti, with one Lysobacter isolate not typical of nodules. In a greenhouse experiment with three irrigation regimes (100, 66 and 33% field capacity), water availability was by far the strongest driver of plant height, branch number and leaf production. Bacterial inoculation on its own did not produce a statistically significant effect, and no inoculated treatment differed significantly from the uninoculated control once the authors corrected for multiple comparisons, though several S. meliloti strains showed a numerical growth advantage under the most severe drought. The authors present this as preliminary baseline data pointing to candidate strains for further testing.",
       "why": "This paper runs almost the same design as your water-availability treatments: discrete irrigation levels as percent of field capacity, applied to the same host species, with growth traits as the outcome. It is a useful calibration point for how big a water effect to expect relative to a bacterial one in alfalfa, since here the irrigation regime swamped any inoculation effect, and it is a caution about underpowered inoculation trials, since their strain comparisons lost significance after correcting for multiplicity with a small number of isolates and replicates. It also bears directly on your fifth question, since the isolates are S. meliloti recovered from nodules under field drought, giving you a set of regionally sourced strains and a drought phenotyping protocol you could compare against what persists in your own transfer cycles, and a reminder to plan replication and correction up front if you want to claim a strain-level drought effect on nodulation in your own chapters.",
       "added_by": "routine"
+    },
+    {
+      "week": "2026-11-30",
+      "title": "Root-Applied Betaine Alleviates Drought Stress in Soybean by Modulating Carbon and Nitrogen Metabolism and Rhizosphere Functions",
+      "authors": "Liang Cao, Hang Xu, Siqi Zhang, Weiran Ma, Bin Qin, Yuxian Zhang",
+      "journal": "Plants",
+      "year": 2026,
+      "published": "2026-11-27",
+      "doi": "10.3390/plants15233727",
+      "tags": [
+        "drought stress",
+        "rhizosphere function",
+        "root exudates",
+        "metagenomics",
+        "nitrogen metabolism"
+      ],
+      "read_minutes": 12,
+      "summary": "This is a three year pot experiment on soybean with four treatments: well watered, well watered plus root applied betaine, drought, and drought plus betaine. Under drought, betaine raised yield by 13 to 16 percent across the three years. It also raised antioxidant enzyme activity, soluble sugar and proline, and lowered malondialdehyde, alongside higher sucrose and nitrogen metabolism enzyme activity and better nitrogen use efficiency. In the rhizosphere, betaine partly reversed the drop in soil enzyme activity caused by drought and was linked to shifts in carbohydrate, amino acid and nitrogen related metabolites and in the abundance of bacterial functional genes measured by metagenomics. The authors conclude that root applied betaine eases soybean drought stress through coordinated plant physiology and rhizosphere metabolic and functional changes.",
+      "why": "This paper gives you a concrete case of a root applied compound changing rhizosphere chemistry and bacterial functional potential together with plant physiology under drought, close to what you are resolving for your water treatments. It shows that pairing soil enzyme assays and metagenomic gene profiling with plant physiological measures can reveal a coordinated drought response, a useful comparison alongside your 16S amplicon and hyperspectral data when you ask how a stressed plant changes what it releases from its roots and how the bacteria answer. The repeated three year pot design with four crossed treatments is also a reference for structuring your transfer cycles with pot as the unit, relevant to your mixed model chapter on pot versus plant. It reminds you that drought effects on rhizosphere function show up in enzyme activity and gene abundance, not diversity metrics alone.",
+      "added_by": "routine"
     }
   ],
   "classics": [
