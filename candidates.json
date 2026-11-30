@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-11-23T00:33:46Z",
+  "generated_at": "2026-11-30T01:42:24Z",
   "window_days": 60,
   "fallback_days": 90,
   "note": "Candidates published recently, not already in papers.json, metadata from Crossref, abstracts from OpenAlex/Crossref. Ranked by a keyword score; the routine makes the final choice and writes the notes.",
   "candidates": [
-    {
-      "doi": "10.3390/plants15223611",
-      "title": "Phenotypic and Molecular Characterization of Nodule-Associated Bacterial Isolates from Medicago sativa and Their Growth Response Under Drought Stress",
-      "journal": "Plants",
-      "authors": [
-        "Khaoula Habbadi",
-        "Hiba Yahyaoui",
-        "Rachid Aboutayeb",
-        "Nizar Battas",
-        "Salma El Iraqui",
-        "Faical Aoujil",
-        "Ilyass Maafa",
-        "Jamila Bouarda",
-        "Aziz Aziz",
-        "Majida Hafidi",
-        "Khalid Azim"
-      ],
-      "abstract": "As climate change increases, drought is a major constraint on alfalfa (Medicago sativa L.) productivity, particularly in Mediterranean environments. Native rhizobia are considered promising bioinoculants for improving crop adaptation to water-limited conditions. This preliminary study investigated nodule-associated bacteria isolated from alfalfa grown in two Moroccan agroecological regions and preliminarily assessed their effects on plant growth under different water regimes. Fifty-six isolates were recovered from nodules, and six isolates were selected following morphological and pathogenicity screening. Molecular identification based on 16S rRNA gene sequencing suggested that most isolates were affiliated with Sinorhizobium (closest match S. meliloti), while one isolate was affiliated with Lysobacter sp., a non-classical nodule associate whose functional role was not assessed in this study. Greenhouse experiments conducted under three irrigation regimes (100, 66 and 33% field capacity) demonstrated that water availability was the main factor affecting plant height, branch number and leaf production (p < 0.001). Although bacterial inoculation did not exert a significant effect, and no comparison with the controls remained significant after multiplicity adjustment, several S. meliloti strains tended to show greater plant growth than uninoculated plants under severe drought, although these differences were not statistically significant. These preliminary findings, based on a limited number of sampling sites, isolates and biological replicates, provide baseline information on nodule-associated bacteria of Moroccan alfalfa and identify candidate isolates meriting further characterization for future bioinoculant development.",
-      "relevance": 17.528778,
-      "hits": [
-        "Sinorhizobium meliloti drought nodulation"
-      ],
-      "window_days": 60,
-      "score": 21.68,
-      "published": "2026-11-18",
-      "age_days": 5,
-      "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.3390/plants15223611"
-    },
     {
       "doi": "10.3389/fpls.2026.1938013",
       "title": "New insights into root 2-naphtholic acid exudation, microbiome recruitment, and designing of drought-smart future crops",
@@ -45,15 +16,16 @@
         "Mahmudul Hoque",
         "Md. Mahadi Hasan"
       ],
-      "abstract": "the wider landscape of rhizosphere ecology, chemical signaling, and stress-adaptive sustainable agricultural solutions.In this paper, we provide opinions relevant to the topic and new dimension of research. First, microbial diversity should be treated as an upstream constraint on host chemical signaling rather than as a correlate of plant performance. Second, 2-NA is the best read as a proof of principle for multifunctional exudates, not as a candidate agricultural input. Third, the distance between the mechanism and field deployment is considerably greater than current enthusiasm for microbiome engineering suggests.The novel insights from Chen et al. (2026) demonstrate that drought stressed plants grown with highestdiversity community (D1) accumulated 2-NA at approximately 16.5 μg•mL⁻¹, while intermediate diversity (D2) yielded around 0.27 μg•mL⁻¹, and the lowest diversity soil (D3) yielded none. Because 2-NA was undetectable in well-watered treatment, drought appears to act as the trigger and diversity as the gain control. Integrated transcriptomic and metabolomic profiling linked 2-NA accumulation to phenylpropanoid-related metabolism consistent with broader evidence that community context reshapes plant secondary metabolism under abiotic stress (Li et al.,2025;Kazarina et al., 2025;Yang et al., 2025).Our reading inverts the conventional framing. The \"cry-for-help\" narrative casts the plant as the agent and microbiome as the respondent, suggest the resident community sets the boundaries of what plant can do. Especially, low-diversity rhizospheres showed far broader transcriptional reprogramming than high diversity ones. We interpret this as a metabolic economy, where a diversity community supplies functional insurance, the host can invest narrowly and precisely; where it does not, the plant is pushed towards costly, diffuse and less targeted responses (Yang et al., 2021;Domeignoz-Horta et al., 2024).On this view, diversity is chemical signaling capital.This carries an uncomfortable agronomic implication. Intensive tillage, monoculture and heavy agrochemical loading erode rhizosphere diversity (Xiang et al., 2025). If precise, drought adaptive signaling depends on a diverse resident community, then diversity erosion may progressively disable the very recruitment mechanism that microbiome-based agriculture hopes to exploit. An important caveat should temper this interpretation. Dilution-to-extinction alters richness but does not hold composition constant, because rare taxa and their functional genes are lost together. \"Diversity\" is therefore an operational rather than a clean variable here, and the design cannot separate the effect of species richness itself from the loss of specific keystone lineages. Resolving this will require synthetic communities of matched composition but varied richness, assembled across contrasting soils. In this study, author elegantly used effective dilutions (10 -1 , 10 -4, 10 -7 ), which allow the quantitative separation of diversity function correlation without confusing community composition effects (CCE)Figure 1) (Chen et al. 2026). In response to drought stress, high-density rhizosphere community (D1), triggers the accumulation of 2-naphtholic acid (2-NA) at 16.54 μg•mL⁻¹, while moderate diversity (D2)and low diversity (D3) soils yielded significantly reduced (0.27 g.mL⁻¹) and undetectable concentration, respectively. However, the 2-NA was totally absent in all well water saturated condition regardless the diversity level, indicating that drought is the triggering signal and indicator of microbial diversity as it confirmed by quantitative amplifier of the specific chemical response (Chen et al. 2026).This overall scenario represents a \"cry-for-help\" model, refers to an adaptive defense mechanism where drought stressed-soybean plant induces root exudates to recruit beneficial microbes (Tharp et al.2026).Li et al. ( 2025) have revealed that drought induces microbiome and metabolic enrichment that help to enhance drought resistance in soybean (Li et al. 2025). In this current study, the microbial variations play crucial role in regulation of root exudates.However, the mechanistic insights into diversity dependence misinterprets in phenylpropanoid biosynthesis. Combined analysis of transcriptome and metabolomic revealed that the pathways related to phenylpropanoid metabolism were particularly high-diversity of microbes, drought-stressed rhizosphere, connecting 2-NA accumulation to this recognized secondary metabolite production route (Chen et al. 2026). This study outputs connect the broader evidence that microbiome variation reshapes secondary metabolism in response to abiotic stress, supporting the production of benzenoids and several lipid-derivative compounds that facilitate to recruit beneficial microbes (Li et al. 2025;Yang et al.2025;Kazarina et al.2025).A conceptual opinion is that microbial diversity acts as an upstream ecological fitter that restricts the breadth of host drought-response rewiring. Low density of rhizosphere showed wider range of transcriptional reprogramming where 3530 genes expressed differentially in D7, while 550 genes expressed in D1. These findings suggest that high diversity communities (HDCs) regulate plant stress responses by providing functional support to plants at molecular level known as molecular self-help (Chen et al. 2026). This connects with the insurance strategy of biodiversity; wherein diverse communities provide redundant functional power that alleviates ecosystem processes in unrest condition (Yang et al.2021;Domeignoz-Horta et al.2024). However, in case of holobiont wherein the microbial diversity modulates the plants stress investment strategy that exchange metabolic breadth for chemical care. These findings explore a cautionary aspect of agricultural intensification. Moreover, Lack of proper strategies on tillage, monoculture and uncontrolled use of agrochemicals significantly damage rhizosphere microbial diversity (Xiang et al. 2025). If microbial diversity (MD) is a requirement for precision chemical signaling that facilitates effective drought-adaptive microbiome recruitment. In contrast, diversity erosion (DE) may steadily impair the plants' ability to organized rhizosphere assembly (RA) under environmental stress, indicating vulnerability that warrants prompt attention for designing climate-smart future crops.Exudate-mediated recruitment is not itself novel: malic acid attacts Bacillus subtilis, strigolactones recruit arbuscular mycorrhizal fungi, flavonoids initiate rhizobial nodulation through NodD (Ruan et al. 2026;Qiao et al. 2024). What distinguishes 2-NA is that a single benzoid appears to three roles at a once (Chen et al. 2026;Niu et al., 2025). It acts as chemoattractant sensed by three methyl-accepting chemotaxis protein (ΔmcpU, ΔmcpY, ΔmcpZ), with a deletion mutant showing substantially reduced chemotaxis and root colonization. It serves as a nutritional reward taken up through an ATP-binding cassette (ABC) transporter system encoded upgBAEI, it functions as a regulatory ligand that binds Ncycling protein NirK, NapA, and FixI, confirmed by molecular docking and microscale thermophoresis, with napA expression strongly induced in co-culture. Comparable metabolite-driven shaping of rhizosphere bacteria has been reported during drought and rehydration in other systems (Lei et al., 2025;Zhao et al.,2025).2-NA identified as diversity-induced root exudate that accumulates in response to drought stress and help to microbiome assembly (Chen et al. 2026). Root exudate-mediated Ku recruitment has previously emphasized on how malic acid attracts Bacillus subtilis, strigolactons recruit arbuscular mycorrizal fungi, and flavonoids initiate rhizobial nodulation (Ruan et al. 2026;Qiao et al. 2024). The emerging role of a specific benzenoid acts as drought-responsive chemoattractant exhibits this functional level that reveals that metabolite variability in root exudates drought-specific information (Niu et al. 2025).Chen et al. ( 2026) explore three different functions of 2-NA that combinedly generate a cascading plant-microbe interaction. First, 2-NA acts as a chemoattractant. Chen et al. (2026) found that Sinorhizobium CS204 induces 87% higher chemotaxis regarding 2-NA compared to control, where the colonization efficiency increased by 361.86% after 2-NA application (Chen et al. 2026). The deletion mutants (ΔmcpU, ΔmcpY, ΔmcpZ) produced three MCPs are the primary sensors mediating this chemotactic response (Figure 1), with binding free energies of -5.9 to -7.0 kcal.mol -1 (Chen et al.). However, loss of function mutants exhibited 54-61% decline in chemotaxis and 17-69% reduction in root colonization, ensuring the genetic proof of the MCP-2-NA sensory axis (Chen et al. strains, so the specificity of 2-NA for beneficial taxa as opposed to the many soil bacteria that metabolize aromatic compound remains open. Until these gaps are closed, 2-Na is a compelling mechanistic exemplar rather than an established lever.The functional payoff reported by Chen et al. ( 2026) is nutritional. Under drought, restricted mass flow limits N delivery, impairing protein synthesis, photosynthesis and reactive-oxygen scavengers (de Vries et al., 2020). Co-application of 2-NA with Sinorhizobium CS204, increased plant biomass roughly 38%, improved photosynthesis and stomatal performance, altered expression of antioxidant and drought-responsive genes and raised tissue concentration of several mineral nutrients (Figure 1). This is consistent with growing evidence that rhizobia influence soil N cycling well beyond classical nodule symbiosis, and with field demonstration that improved rhizobial inoculants can raise nodulation, N-fixation and legume yield (Ling et al.,2022;Shah et al., 2024).One consequence deserves more scrutiny than it has received. The treatment reportedly upregulates denitrification (NirK, NapA, NorB, NosZ) alongside N-fixation. Denitrification is not a uniformly benign process: incomplete denitrification is a major source of nitrous-oxide, a greenhouse gas with high radiative forcing, and drying-rewetting cycles are known hotspots for such emissions. A drought mitigation strategy stimulates denitrification could therefore trade water-stress resilience against climate burden. No N2O flax data accompany the current work, and in our view no scald application should be contemplated until the NosZ-to-NirK balance and the resulting N2O:N2 product ratio are measured directly in soil.The gap between these results and agricultural practice is substantial, and we think it should be started plainly rather than bridged rhetorically. Persistence is the first obstacle: naphthalene-derived acids are readily biodegraded from common soil bacteria and sorb strongly to organic matter and clays, so the effective rhizosphere concentration of an applied dose is unlikely to resemble that achieved in controlled systems. Soil type, pH, temperature and moisture regime will all modulate this, and more has been varied systematically.Second, ecological selectivity is unproven at community scale. Applying an aromatic acid to soil may preferentially favor aromatic-degrading taxa, some of which are opportunists, and could shift community structure in ways that are unhelpful or difficult to reverse. Third, the biosafety and regulatory position of applying a naphthalene derivative to agricultural soil is not trivial and has not been addressed. Fourth, the economics of synthesizing and delivering a defined metabolite at field scale, alongside a live inoculant with its own formulation and shelf-life constrains, remain unexplored.These considerations argue for two parallel and non-exclusive strategies. The more immediately actionable is restoration of soil microbial diversity through reduced tillages, cover cropping, diversified rotation and organic amendment, supporting the endogenous capacity for 2-NA-mediated recruitment.The more speculative is targeted co-application of a metabolite with a compatible keystone strain as a biostimulant, which should be treated as research program rather than a near-term product. Progress of both will depend on standardized multi-omics frameworks capable of linking microbial community composition to function across sites and seasons, an area where methodological harmonization remains a recognized bottleneck (Kumar et al., 2023).Chen et al. ( 2026) provide the latest mechanistic framework to date of how resident microbial diversity conditions a plant's chemical recruitments of beneficial partners under drought. We found it as evidence that diversity is a functional prerequisite for practice host signaling, and that individual exudates can be multifunctional in ways that classical signal-versus-substrate distinctions do not capture.. The priorities we would set are correspondingly modest and testable, identification and genetic validation of the 2-NA biosynthesis pathway; measurement of exudation kinetics under realistic, fluctuating drought rather than imposed step changes; determination of the fate, half-life and sorption behavior of 2-NA across contrasting soils; assessment of community-level and N2O consequences; and examination of whether diversity-conditioned signaling operates in cereals and other legumes (Gahlot, 2026). Multi-side field evaluation should follow, not precede, these steps. Framed this way, the contribution of this work is conceptual rather than immediately applied. It does not yet deliver droughtsmart agriculture but clarifies what such a strategy would need to be built upon and it suggest that protecting the diversity already present in agricultural soils may be a more reliable investment than engineering it. However, this study further opens new dimension of research on diversity-dependent chemical ecology of drought adaptation in soybean that incorporated plant metabolomics, bacterial sensor biology and N biogeochemistry, which merely resolves a long-standing gap in our understanding of diversity function relationship in the rhizosphere but also microbiome-assisted climate-smart crop improvement.",
-      "relevance": 21.36007,
+      "abstract": "the wider landscape of rhizosphere ecology, chemical signaling, and stress-adaptive sustainable agricultural solutions. In this paper, we provide opinions relevant to the topic and new dimension of research. First, microbial diversity should be treated as an upstream constraint on host chemical signaling rather than as a correlate of plant performance. Second, 2-NA is the best read as a proof of principle for multifunctional exudates, not as a candidate agricultural input. Third, the distance between the mechanism and field deployment is considerably greater than current enthusiasm for microbiome engineering suggests. The novel insights from Chen et al. (2026) demonstrate that drought stressed plants grown with highestdiversity community (D1) accumulated 2-NA at approximately 16.5 μg•mL⁻¹, while intermediate diversity (D2) yielded around 0.27 μg•mL⁻¹, and the lowest diversity soil (D3) yielded none. Because 2-NA was undetectable in well-watered treatment, drought appears to act as the trigger and diversity as the gain control. Integrated transcriptomic and metabolomic profiling linked 2-NA accumulation to phenylpropanoid-related metabolism consistent with broader evidence that community context reshapes plant secondary metabolism under abiotic stress (Li et al.,2025;Kazarina et al., 2025;Yang et al., 2025). Our reading inverts the conventional framing. The \"cry-for-help\" narrative casts the plant as the agent and microbiome as the respondent, suggest the resident community sets the boundaries of what plant can do. Especially, low-diversity rhizospheres showed far broader transcriptional reprogramming than high diversity ones. We interpret this as a metabolic economy, where a diversity community supplies functional insurance, the host can invest narrowly and precisely; where it does not, the plant is pushed towards costly, diffuse and less targeted responses (Yang et al., 2021;Domeignoz-Horta et al., 2024). On this view, diversity is chemical signaling capital. This carries an uncomfortable agronomic implication. Intensive tillage, monoculture and heavy agrochemical loading erode rhizosphere diversity (Xiang et al., 2025). If precise, drought adaptive signaling depends on a diverse resident community, then diversity erosion may progressively disable the very recruitment mechanism that microbiome-based agriculture hopes to exploit. An important caveat should temper this interpretation. Dilution-to-extinction alters richness but does not hold composition constant, because rare taxa and their functional genes are lost together. \"Diversity\" is therefore an operational rather than a clean variable here, and the design cannot separate the effect of species richness itself from the loss of specific keystone lineages. Resolving this will require synthetic communities of matched composition but varied richness, assembled across contrasting soils. In this study, author elegantly used effective dilutions (10 -1 , 10 -4, 10 -7 ), which allow the quantitative separation of diversity function correlation without confusing community composition effects (CCE)Figure 1) (Chen et al. 2026). In response to drought stress, high-density rhizosphere community (D1), triggers the accumulation of 2-naphtholic acid (2-NA) at 16.54 μg•mL⁻¹, while moderate diversity (D2)and low diversity (D3) soils yielded significantly reduced (0.27 g.mL⁻¹) and undetectable concentration, respectively. However, the 2-NA was totally absent in all well water saturated condition regardless the diversity level, indicating that drought is the triggering signal and indicator of microbial diversity as it confirmed by quantitative amplifier of the specific chemical response (Chen et al. 2026). This overall scenario represents a \"cry-for-help\" model, refers to an adaptive defense mechanism where drought stressed-soybean plant induces root exudates to recruit beneficial microbes (Tharp et al.2026). Li et al. ( 2025) have revealed that drought induces microbiome and metabolic enrichment that help to enhance drought resistance in soybean (Li et al. 2025). In this current study, the microbial variations play crucial role in regulation of root exudates. However, the mechanistic insights into diversity dependence misinterprets in phenylpropanoid biosynthesis. Combined analysis of transcriptome and metabolomic revealed that the pathways related to phenylpropanoid metabolism were particularly high-diversity of microbes, drought-stressed rhizosphere, connecting 2-NA accumulation to this recognized secondary metabolite production route (Chen et al. 2026). This study outputs connect the broader evidence that microbiome variation reshapes secondary metabolism in response to abiotic stress, supporting the production of benzenoids and several lipid-derivative compounds that facilitate to recruit beneficial microbes (Li et al. 2025;Yang et al.2025;Kazarina et al.2025).A conceptual opinion is that microbial diversity acts as an upstream ecological fitter that restricts the breadth of host drought-response rewiring. Low density of rhizosphere showed wider range of transcriptional reprogramming where 3530 genes expressed differentially in D7, while 550 genes expressed in D1. These findings suggest that high diversity communities (HDCs) regulate plant stress responses by providing functional support to plants at molecular level known as molecular self-help (Chen et al. 2026). This connects with the insurance strategy of biodiversity; wherein diverse communities provide redundant functional power that alleviates ecosystem processes in unrest condition (Yang et al.2021;Domeignoz-Horta et al.2024). However, in case of holobiont wherein the microbial diversity modulates the plants stress investment strategy that exchange metabolic breadth for chemical care. These findings explore a cautionary aspect of agricultural intensification. Moreover, Lack of proper strategies on tillage, monoculture and uncontrolled use of agrochemicals significantly damage rhizosphere microbial diversity (Xiang et al. 2025). If microbial diversity (MD) is a requirement for precision chemical signaling that facilitates effective drought-adaptive microbiome recruitment. In contrast, diversity erosion (DE) may steadily impair the plants' ability to organized rhizosphere assembly (RA) under environmental stress, indicating vulnerability that warrants prompt attention for designing climate-smart future crops. Exudate-mediated recruitment is not itself novel: malic acid attacts Bacillus subtilis, strigolactones recruit arbuscular mycorrhizal fungi, flavonoids initiate rhizobial nodulation through NodD (Ruan et al. 2026;Qiao et al. 2024). What distinguishes 2-NA is that a single benzoid appears to three roles at a once (Chen et al. 2026;Niu et al., 2025). It acts as chemoattractant sensed by three methyl-accepting chemotaxis protein (ΔmcpU, ΔmcpY, ΔmcpZ), with a deletion mutant showing substantially reduced chemotaxis and root colonization. It serves as a nutritional reward taken up through an ATP-binding cassette (ABC) transporter system encoded upgBAEI, it functions as a regulatory ligand that binds Ncycling protein NirK, NapA, and FixI, confirmed by molecular docking and microscale thermophoresis, with napA expression strongly induced in co-culture. Comparable metabolite-driven shaping of rhizosphere bacteria has been reported during drought and rehydration in other systems (Lei et al., 2025;Zhao et al.,2025).2-NA identified as diversity-induced root exudate that accumulates in response to drought stress and help to microbiome assembly (Chen et al. 2026). Root exudate-mediated Ku recruitment has previously emphasized on how malic acid attracts Bacillus subtilis, strigolactons recruit arbuscular mycorrizal fungi, and flavonoids initiate rhizobial nodulation (Ruan et al. 2026;Qiao et al. 2024). The emerging role of a specific benzenoid acts as drought-responsive chemoattractant exhibits this functional level that reveals that metabolite variability in root exudates drought-specific information (Niu et al. 2025). Chen et al. ( 2026) explore three different functions of 2-NA that combinedly generate a cascading plant-microbe interaction. First, 2-NA acts as a chemoattractant. Chen et al. (2026) found that Sinorhizobium CS204 induces 87% higher chemotaxis regarding 2-NA compared to control, where the colonization efficiency increased by 361.86% after 2-NA application (Chen et al. 2026). The deletion mutants (ΔmcpU, ΔmcpY, ΔmcpZ) produced three MCPs are the primary sensors mediating this chemotactic response (Figure 1), with binding free energies of -5.9 to -7.0 kcal.mol -1 (Chen et al.). However, loss of function mutants exhibited 54-61% decline in chemotaxis and 17-69% reduction in root colonization, ensuring the genetic proof of the MCP-2-NA sensory axis (Chen et al. strains, so the specificity of 2-NA for beneficial taxa as opposed to the many soil bacteria that metabolize aromatic compound remains open. Until these gaps are closed, 2-Na is a compelling mechanistic exemplar rather than an established lever. The functional payoff reported by Chen et al. ( 2026) is nutritional. Under drought, restricted mass flow limits N delivery, impairing protein synthesis, photosynthesis and reactive-oxygen scavengers (de Vries et al., 2020). Co-application of 2-NA with Sinorhizobium CS204, increased plant biomass roughly 38%, improved photosynthesis and stomatal performance, altered expression of antioxidant and drought-responsive genes and raised tissue concentration of several mineral nutrients (Figure 1). This is consistent with growing evidence that rhizobia influence soil N cycling well beyond classical nodule symbiosis, and with field demonstration that improved rhizobial inoculants can raise nodulation, N-fixation and legume yield (Ling et al.,2022;Shah et al., 2024). One consequence deserves more scrutiny than it has received. The treatment reportedly upregulates denitrification (NirK, NapA, NorB, NosZ) alongside N-fixation. Denitrification is not a uniformly benign process: incomplete denitrification is a major source of nitrous-oxide, a greenhouse gas with high radiative forcing, and drying-rewetting cycles are known hotspots for such emissions. A drought mitigation strategy stimulates denitrification could therefore trade water-stress resilience against climate burden. No N2O flax data accompany the current work, and in our view no scald application should be contemplated until the NosZ-to-NirK balance and the resulting N2O:N2 product ratio are measured directly in soil. The gap between these results and agricultural practice is substantial, and we think it should be started plainly rather than bridged rhetorically. Persistence is the first obstacle: naphthalene-derived acids are readily biodegraded from common soil bacteria and sorb strongly to organic matter and clays, so the effective rhizosphere concentration of an applied dose is unlikely to resemble that achieved in controlled systems. Soil type, pH, temperature and moisture regime will all modulate this, and more has been varied systematically. Second, ecological selectivity is unproven at community scale. Applying an aromatic acid to soil may preferentially favor aromatic-degrading taxa, some of which are opportunists, and could shift community structure in ways that are unhelpful or difficult to reverse. Third, the biosafety and regulatory position of applying a naphthalene derivative to agricultural soil is not trivial and has not been addressed. Fourth, the economics of synthesizing and delivering a defined metabolite at field scale, alongside a live inoculant with its own formulation and shelf-life constrains, remain unexplored. These considerations argue for two parallel and non-exclusive strategies. The more immediately actionable is restoration of soil microbial diversity through reduced tillages, cover cropping, diversified rotation and organic amendment, supporting the endogenous capacity for 2-NA-mediated recruitment. The more speculative is targeted co-application of a metabolite with a compatible keystone strain as a biostimulant, which should be treated as research program rather than a near-term product. Progress of both will depend on standardized multi-omics frameworks capable of linking microbial community composition to function across sites and seasons, an area where methodological harmonization remains a recognized bottleneck (Kumar et al., 2023). Chen et al. ( 2026) provide the latest mechanistic framework to date of how resident microbial diversity conditions a plant's chemical recruitments of beneficial partners under drought. We found it as evidence that diversity is a functional prerequisite for practice host signaling, and that individual exudates can be multifunctional in ways that classical signal-versus-substrate distinctions do not capture.. The priorities we would set are correspondingly modest and testable, identification and genetic validation of the 2-NA biosynthesis pathway; measurement of exudation kinetics under realistic, fluctuating drought rather than imposed step changes; determination of the fate, half-life and sorption behavior of 2-NA across contrasting soils; assessment of community-level and N2O consequences; and examination of whether diversity-conditioned signaling operates in cereals and other legumes (Gahlot, 2026). Multi-side field evaluation should follow, not precede, these steps. Framed this way, the contribution of this work is conceptual rather than immediately applied. It does not yet deliver droughtsmart agriculture but clarifies what such a strategy would need to be built upon and it suggest that protecting the diversity already present in agricultural soils may be a more reliable investment than engineering it. However, this study further opens new dimension of research on diversity-dependent chemical ecology of drought adaptation in soybean that incorporated plant metabolomics, bacterial sensor biology and N biogeochemistry, which merely resolves a long-standing gap in our understanding of diversity function relationship in the rhizosphere but also microbiome-assisted climate-smart crop improvement.",
+      "relevance": 21.857946,
       "hits": [
-        "rhizosphere microbiome drought root exudate"
+        "rhizosphere microbiome drought root exudate",
+        "root exudation drought bacteria"
       ],
       "window_days": 60,
-      "score": 20.71,
+      "score": 22.22,
       "published": "2026-10-16",
-      "age_days": 38,
+      "age_days": 45,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.3389/fpls.2026.1938013"
     },
@@ -68,16 +40,39 @@
         "Qianbing Zhang"
       ],
       "abstract": "Alfalfa (Medicago sativa L.) is a widely cultivated forage legume, but its productivity is severely constrained under saline–alkali conditions due to impaired nutrient uptake, ionic imbalance, and disruption of its symbiosis with Ensifer meliloti. Conventional reclamation methods rely on chemical inputs, which are often costly and environmentally unsustainable. This review synthesizes sustainable strategies for improving alfalfa performance in salt-affected soils, with particular emphasis on microbial bioinoculants, including plant growth-promoting rhizobacteria, arbuscular mycorrhizal fungi, rhizobia, and endophytes. These microorganisms can alleviate stress by improving ion homeostasis, osmotic adjustment, antioxidant defense, phytohormone regulation, and nutrient solubilization. Recent findings indicate that saline–alkali stress and plant genotype are associated with shifts in alfalfa rhizosphere and endophytic communities, including changes in potentially beneficial taxa. The review also integrates physiological, molecular, and multi-omics insights underlying stress tolerance, along with advances in breeding resilient cultivars. It also highlights microbiome dynamics, inoculant delivery systems, and agronomic practices that influence field performance. Overall, combining stress-tolerant alfalfa genotypes with tailored microbial consortia and improved soil management offers a promising strategy to improve alfalfa productivity and support saline–alkali soil management, although long-term field validation remains limited.",
-      "relevance": 4.168894,
+      "relevance": 4.2688155,
       "hits": [
         "Medicago rhizosphere microbiome"
       ],
       "window_days": 60,
       "score": 15.54,
       "published": "2026-10-09",
-      "age_days": 45,
+      "age_days": 52,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.3390/soilsystems10100118"
+    },
+    {
+      "doi": "10.1016/j.microb.2026.100830",
+      "title": "Pseudomonas aeruginosa AJ D2 as an ecosystem engineer: Microbiome assembly and plant growth in halophilic soils",
+      "journal": "The Microbe",
+      "authors": [
+        "Abhijeet Joshi",
+        "Rajal Dave",
+        "Hetveeba Vank",
+        "Nilamba Basiya",
+        "Kajalba Jadeja"
+      ],
+      "abstract": "Plant growth-promoting rhizobacteria (PGPR) can shape rhizosphere microbiomes both through the antimicrobial and other secondary metabolites they secrete and through their activity as living, colonizing organisms, but the relative contribution of each route is rarely disentangled. We compared the effects of Pseudomonas aeruginosa AJ D2, applied either as a crude cell-free organic extract (CFOE) of its secreted metabolites or as a live inoculant, on rhizosphere bacterial communities and early growth of Gossypium hirsutum (cotton) in agricultural and halophilic soils. Plant phenotypic responses and community-level physiological profiling (BIOLOG EcoPlates™) were assessed across three independent biological replicates per treatment; 16S rRNA gene amplicon sequencing was performed on pooled composite soil samples representing each treatment × soil combination. The CFOE produced modest taxonomic shifts, chiefly a reduction in Gram-positive genera such as Bacillus, without altering community metabolic potential or plant growth. Live AJ D2 inoculation was associated with substantially greater restructuring of the rhizosphere community, including a marked reduction in Shannon diversity in halophilic soil (from 2.54 to 1.09) and dominance by Pseudomonas (50.2% relative abundance). Despite this reduction in taxonomic diversity, the live-inoculated community reached a higher metabolic activity (AWCD) plateau and greater substrate richness (19 to 29 substrates utilized) than the uninoculated control, with markedly higher utilization of carbohydrates and amino acids. Root length under halophilic stress increased by 42% with live inoculation (Tukey’s HSD, p<0.05), the only plant growth response that reached statistical significance, and was accompanied by small, non-significant reductions in shoot length and chlorophyll content. These findings indicate that the ecological and plant growth-promoting effects of strain AJ D2 are more closely tied to the living, colonizing bacterium than to its secreted chemistry alone, consistent with the organism acting as an ecosystem engineer of the cotton rhizosphere under salinity stress. As the microbiome sequencing was performed on a single pooled sample per treatment, these compositional findings are best regarded as an initial, hypothesis-generating characterization to be confirmed with biologically replicated sequencing.",
+      "relevance": 8.061779,
+      "hits": [
+        "stress combination plant rhizosphere"
+      ],
+      "window_days": 60,
+      "score": 10.58,
+      "published": "2026-12-01",
+      "age_days": -1,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.1016/j.microb.2026.100830"
     },
     {
       "doi": "10.1016/j.indcrop.2026.124648",
@@ -92,14 +87,14 @@
         "Dengfeng Dong"
       ],
       "abstract": "While conventional phosphorus fertilizer application temporarily meets plant phosphorus demand, its long-term overuse has caused widespread and potentially irreversible ecological damage. Phosphate-solubilizing microorganisms (PSMs) are widely recognized as a sustainable alternative to enhance plant phosphorus acquisition; however, most studies to date have focused on screening PSMs for P-solubilizing traits, while a systematic characterization of the transcriptional and metabolic dynamics in sugarcane following PSM inoculation remains a critical and largely unaddressed knowledge gap. To address this gap, we integrated 16S rRNA amplicon sequencing, plant growth-promoting trait assays, whole-genome analysis of bacterial isolates, host transcriptomics, untargeted metabolomics, rhizosphere microbiome profiling, and soil physicochemical and plant physiological analyses to comprehensively elucidate the mechanisms underlying PSM-mediated phosphorus uptake in sugarcane under varying phosphorus availability. First, through amplicon sequencing of sugarcane rhizosphere samples under high- and low-phosphorus conditions, we identified Gammaproteobacteria and Burkholderiales as core microbial taxa responsive to soil phosphorus levels. We subsequently isolated 21 culturable PSMs from the sugarcane rhizosphere and, after systematic validation of their P-solubilizing and plant growth-promoting traits, narrowed the selection to two elite strains that significantly enhanced sugarcane phosphorus uptake: Burkholderia seminalis Y2 and Pantoea sp. Y20. Functional and genomic analyses revealed that Y20 strain primarily solubilize inorganic phosphorus via gluconic acid secretion. Focusing on the superior strain Y20, we performed integrated multi-omics analyses to elucidate its multifaceted mode of action. Rhizosphere microbiome profiling showed that Y20 inoculation markedly reshaped the sugarcane rhizosphere microbial community, with a significantly increased relative abundance of beneficial genera, including Streptomyces , Lechevalieria , and Mycobacterium . Concurrently, Y20 inoculation substantially improved the rhizosphere phosphorus acquisition microenvironment by increasing soil organic matter and available phosphorus content, enhancing rhizosphere acid phosphatase activity, and ultimately improving key agronomic traits of sugarcane. Crucially, integrated transcriptomic and metabolomic analyses directly addressed the central knowledge gap by demonstrating that Y20 enabled sugarcane to cope with low- phosphorus stress through regulation of flavonoid biosynthesis, circadian rhythm, and genes involved in tropane and piperidine alkaloid biosynthetic pathways. Key flavonoid biosynthesis genes ( CHI , CHS , CYP75B1 , etc.) were significantly upregulated, accompanied by marked increases in phloretin, fustin, luteolin, and other flavonoid metabolites, thereby identifying flavonoid biosynthesis as a central component of the phosphate-solubilizing bacteria (PSB)-mediated phosphorus uptake promotion mechanism. Collectively, this study provides the first systematic characterization of transcriptional and metabolic dynamics in sugarcane following PSB inoculation and, through integrated multi-omics approaches, comprehensively reveals the multidimensional mechanisms by which PSBs facilitate plant phosphorus acquisition. Our findings lay a solid theoretical foundation for the development of sustainable phosphorus management strategies and high-efficiency PSB-based microbial fertilizers for sugarcane production.",
-      "relevance": 6.8249874,
+      "relevance": 6.909831,
       "hits": [
         "host-mediated microbiome selection"
       ],
       "window_days": 60,
       "score": 10.57,
       "published": "2026-11-01",
-      "age_days": 22,
+      "age_days": 29,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1016/j.indcrop.2026.124648"
     },
@@ -111,16 +106,111 @@
         "Vikas"
       ],
       "abstract": "Climate change-induced abiotic stresses, particularly drought and salinity, severely constrain global agricultural productivity. While natural plant-microbe interactions enhance stress tolerance, their efficacy is often inconsistent under extreme conditions. Synthetic symbiosis—engineering rhizosphere microbiomes and plant-microbe interfaces—presents a theoretical framework and future approach to bypass these limitations. This review aims to synthesize recent advancements in rationally designing next-generation, engineered plant-microbe interactions for sustained drought and salinity resilience. We critically evaluated recent peer-reviewed literature focusing on the genetic engineering of plant-growth-promoting rhizobacteria (PGPR), synthetic microbial consortia (SynComs), and biosensor-driven root-microbe communication. The review structures the molecular mechanisms, genetic circuits, and spatial niche-partitioning strategies currently utilized in modern agricultural synthetic biology. Engineered symbioses mitigate abiotic stress through three primary molecular pathways: (1) modifying root architecture via targeted microbial auxin overproduction; (2) inducing osmotic adjustment and delaying senescence through engineered microbial trehalose synthesis and ACC deaminase activity; and (3) activating antioxidant defenses via reactive oxygen species (ROS) scavenging. Furthermore, we highlight the critical transition from single-strain inoculants to multi-level SynComs. These engineered consortia utilize inter-species quorum sensing and plant-controlled genetic circuits (e.g., root exudate-responsive promoters) to ensure functional complementarity, ecological stability, and targeted, stress-responsive gene expression within the rhizosphere. While still in its experimental infancy, the pursuit of synthetic symbiosis represents a potential paradigm shift in agricultural biotechnology, driving the evolution from natural inoculants toward rationally designed micro-ecosystems. Successful translation from lab-scale assemblies to field applications requires overcoming formulation challenges and navigating biosafety regulations, ultimately holding immense potential for securing crop yields in deteriorating environments.",
-      "relevance": 20.826424,
+      "relevance": 20.919983,
       "hits": [
         "rhizosphere microbiome drought root exudate"
       ],
       "window_days": 60,
       "score": 9.71,
       "published": "2026-11-02",
-      "age_days": 21,
+      "age_days": 28,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1007/s44372-026-00998-y"
+    },
+    {
+      "doi": "10.1007/s00248-026-02933-w",
+      "title": "Cover Crops improve​ fertility,​ Reduce Salinity, and Reshape the Rhizosphere Microbiome and Metabolome in a Semi-Arid Olive Orchard",
+      "journal": "Microbial Ecology",
+      "authors": [
+        "Ayoub Idbella",
+        "Giuliano Bonanomi",
+        "Zakaria Hazzoumi",
+        "Ali Ouhssain",
+        "Ammar Ibnyasser",
+        "Mohamed Zaz",
+        "Mansour Sobeh",
+        "Badreddine Drissi",
+        "Rafik Saddik",
+        "Mohamed Idbella"
+      ],
+      "abstract": "Cover crops are increasingly used to improve soil health and crop productivity, yet their effects on the ecological processes governing rhizosphere functioning remain poorly understood. We integrated soil chemistry, microbial metabarcoding, and untargeted GC–MS metabolomics to investigate how cover crops influence rhizosphere organization in a semi-arid Mediterranean olive orchard. A two-year field experiment compared olive trees grown with a cover crop mixture ( Calendula arvensis and Medicago sativa ) with trees under conventional bare-soil management. Cover cropping enhanced olive growth, increasing tree height, canopy diameter, trunk diameter, and leaf chlorophyll content. These improvements were accompanied by a 1.8-fold increase in total N, a four-fold increase in available P, enhanced acid-phosphatase activity, and an approximately five-fold reduction in electrical conductivity. In contrast, the observed increases in SOM and microbial biomass P were not statistically significant. Rhizosphere bacterial communities shifted toward plant-beneficial taxa, while the relative abundance of fungal genera containing important pathogens declined. Metabolomic profiling identified 102 rhizosphere compounds and clearly separated cover-cropped from bare-soil treatments. Exploratory microbial-metabolite networks further indicated contrasting covariance structures between management systems. Bare-soil rhizospheres contained a comparatively greater proportion of negative metabolite-fungus associations, whereas more than 90% of the retained associations under cover cropping were positive and included several candidate bacteria-fungus relationships. Overall, cover cropping improved olive performance and rhizosphere fertility, reduced soil salinity, and altered microbiome and metabolome organization, supporting its value as a multifunctional management strategy for semi-arid olive orchards.",
+      "relevance": 16.488068,
+      "hits": [
+        "Medicago rhizosphere microbiome"
+      ],
+      "window_days": 60,
+      "score": 9.66,
+      "published": "2026-11-27",
+      "age_days": 3,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.1007/s00248-026-02933-w"
+    },
+    {
+      "doi": "10.3389/fspas.2026.1953450",
+      "title": "Plant growth in lunar regolith: current advances in plant responses, regolith engineering, and sustainable lunar agriculture",
+      "journal": "Frontiers in Astronomy and Space Sciences",
+      "authors": [
+        "Nagarajan Bharathy",
+        "Saiyyeda Firdous",
+        "Theivasigamani Parthasarathi"
+      ],
+      "abstract": "Sustained human presence on the Moon under NASA’s Artemis programme and analogous international initiatives will require bioregenerative life-support systems capable of producing food in situ using lunar resources. Lunar regolith, the biologically sterile and geochemically reactive substrate covering the lunar surface is the only growth medium available in unlimited quantities; however, it presents a fundamentally hostile environment for plant cultivation. This review synthesises the current state of knowledge on plant growth in lunar regolith and its simulants, spanning regolith physicochemical properties, plant morphological, physiological, and molecular responses; effects of partial lunar gravity and space radiation, candidate crop selection, regolith amendment and bioengineering strategies; plant–microbe interactions; closed-loop resource use; and enabling agricultural technologies. The literature consistently demonstrates that germination in lunar regolith is achievable for diverse species, but is invariably accompanied by oxidative stress, genomic damage, impaired photosynthesis, and metabolic disruption. A set of independently validated amendment strategies, including antioxidant pre-treatment, arbuscular mycorrhizal inoculation, phosphorus-solubilising bacteria, organic amendment, struvite fertilisation, seed priming, and cyanobacterial biofertilisation, substantially improves plant outcomes. However, only one published study has tested a combination of these strategies, arbuscular mycorrhizal inoculation with vermicompost, in a single experimental design, and all other combinations remain untested. The primary constraint on lunar agriculture appears not to be germination feasibility, but sustained reproductive viability and genomic stability across successive plant generations, which remains incompletely resolved by any intervention documented to date. The major knowledge gaps identified include short-term experiment dominance, scarcity of authentic lunar regolith, limited molecular data for food crops, underdeveloped rhizosphere microbiome research, and poor integration with habitat-scale life-support systems. Future progress requires combined intervention experiments, multigenerational food crop trials, standardised reporting protocols, and ultimately flight-validated cultivation systems under genuine lunar surface conditions.",
+      "relevance": 8.003764,
+      "hits": [
+        "stress combination plant rhizosphere"
+      ],
+      "window_days": 60,
+      "score": 8.58,
+      "published": "2026-11-05",
+      "age_days": 25,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.3389/fspas.2026.1953450"
+    },
+    {
+      "doi": "10.1016/j.jafr.2026.103358",
+      "title": "Interactions of root-knot, root-lesion and cyst nematodes with legumes and implications for plant-breeding",
+      "journal": "Journal of Agriculture and Food Research",
+      "authors": [
+        "María Córdoba-Sánchez",
+        "Diego Rubiales",
+        "Pablo Castillo",
+        "Juan E. Palomares-Rius"
+      ],
+      "abstract": "Legumes play a pivotal role in global food security, supporting symbiotic nitrogen fixation and sustainable cropping systems, yet their productivity is increasingly constrained by plant-parasitic nematodes. This review synthesises current knowledge of the three major nematode groups affecting legume crops: root-knot nematodes ( Meloidogyne spp.), cyst nematodes ( Heterodera spp.), and root-lesion nematodes ( Pratylenchus spp.). Particular emphasis is placed on their parasitic strategies, host interactions, and implications for plant protection, with plant breeding considered the main sustainable management tool. We examine how the sedentary endoparasites, root-knot and cyst nematodes, establish specialised feeding structures, namely giant cells and syncytia, respectively, which reprogramme host development and interfere with legume-rhizobia symbiosis. Through complex hormonal and molecular crosstalk, these pathogens interfere with nodulation and biological nitrogen fixation. In contrast, migratory root-lesion nematodes cause chronic mechanical damage without establishing permanent feeding sites. Pre- and post-infection resistance mechanisms are reviewed, including structural barriers, chemical deterrents, hypersensitive responses, and hormone-mediated defence pathways. These are discussed alongside characterised resistance loci, including rhg1/Rhg4 in soybean, CRE1 in chickpea and the Rk locus in cowpea. We further review breeding strategies ranging from conventional phenotypic selection and marker-assisted breeding to genomic selection, CRISPR-based genome editing, and high-throughput phenotyping. Emerging approaches that integrate host genetics with rhizosphere-microbiome management to enhance resistance durability are also considered. Despite significant advances in well-studied pathosystems, particularly the soybean-soybean cyst nematode interaction, understanding of most legume-nematode interactions remains limited. Knowledge gaps are especially pronounced in minor and winter legume crops, for which breeding often represents the most practical and sustainable management strategy. Future progress will require multidisciplinary approaches that integrate molecular biology, genomics and agroecology to develop durable nematode resistance and support sustainable legume production.",
+      "relevance": 3.7972147,
+      "hits": [
+        "host-mediated microbiome selection"
+      ],
+      "window_days": 60,
+      "score": 8.54,
+      "published": "2026-12-01",
+      "age_days": -1,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.1016/j.jafr.2026.103358"
+    },
+    {
+      "doi": "10.3389/fagro.2026.1988774",
+      "title": "The ever-widening gap between molecular discovery and agricultural practice: from laboratory precision to field reality",
+      "journal": "Frontiers in Agronomy",
+      "authors": [
+        "Petra Hanáková Bečvářová",
+        "Marek Seidenglanz",
+        "Juan A. Lopez-Raez",
+        "Estíbaliz Larrainzar",
+        "Martina Janoušková",
+        "Iva Smýkalová"
+      ],
+      "abstract": "inconsistent and often difficult to reproduce. This discrepancy reveals a critical gap between molecular discoveries and practical agricultural applications (Figure 1A-C). In this Opinion article, we argue that the main limitation of microbial-based agriculture is no longer the lack of fundamental knowledge on microbial processes, but rather a lack of understanding of how environmental context determines their performance. Opinion3The ecosystemic validation gapModern 'omics' approaches rapidly expand our understanding of rhizosphere processes by increasingly precise characterization of microbial communities, functional genes and biochemical pathways involved in soil nutrient cycling and plant physiology. Advances in molecular biology, microbiome research and rhizosphere ecology have generated a vast body of mechanistic knowledge regarding plant-microbe interactions and their potential roles in sustainable agriculture (Bouwmeester et al. 2025). Sophisticated experimental systems enable the identification of complex processes and interactions under highly controlled conditions, yet they differ significantly from real-world field conditions. Thus, microbial inoculants that are highly effective under the simplified controlled conditions often fail to provide consistent agronomic benefits in complex field environments, where, for instance, they must compete with resident soil microbial communities (Adeniji et al. 2024). The discrepancy between results obtained under controlled conditions and their field verification opens an 'ecosystemic validation gap' that reduces the applicability of microbial technologies in practice (Figure 1B). This gap reflects a fundamental inconsistency between the systems used for discovery and the target systems for application. Laboratory experiments intentionally reduce environmental variability to maximize reproducibility and mechanistic resolution. In contrast, agricultural fields are dynamic systems shaped by multiple interacting factors. As microbial functions are inherently context dependent, successful laboratory performance does not necessarily predict field success. Currently, a linear validation approach is employed to bridge this gap (Figure 1A). The first level of validation consists of in vitro screening of microbial strains or products using axenic and monoxenic systems in the laboratory. The second level involves cultivating model plants with inoculants under controlled conditions. The third level requires inoculating crops under field conditions and evaluating their performance using appropriate indicators. While experimental conditions can be carefully controlled at the first and second levels, the third allows for the assessment of the adaptability, stability, and efficacy of microbial strains under real-world field conditions. Recognizing the ecosystemic validation gap not only highlights the key role of field experimentation, but also radically transforms it. Rather than serving as a final pre-commercialization verification stage, field research should become an essential component of hypothesis generation, selection of adapted microbial strains and technological development. Bridging the validation gap requires experimental frameworks that integrate molecular precision with ecological realism instead of treating them as separate research stages. The need for long-term field validationAgroecosystems are inherently heterogeneous in space and time, and microbial establishment and functionality cannot be understood independently of the environmental conditions in which they occur. The effectiveness of beneficial microorganisms in agriculture depends not only on the introduced strains, but also on a wide range of external factors. Some of them are controllable, such as crop genotype, management system, pest management method; however, others are not, such as soil type, climatic region and inter-annual fluctuation of temperature and precipitation. The challenge of understanding the context-dependency of microbial functions and benefits in agroecosystems must be targeted by combining different types of experimentation (Figure 1C). For example, the selection of legume varieties with high symbiotic capacity, i.e. ability to support microbial symbionts, can be initiated by screening trials using verified inoculants in pot experiments under controlled conditions. This allows for the inclusion of wide range of genotypes and reliable linking of symbiont development with explanatory variables, such as root traits or plant growth dynamics. However, further validation of the screening results requires multi-year field trials at multiple locations and under different agronomic conditions to obtain reliable results across confounding factors. Interannual climatic variability is a well-known confounding factor, which not only affects overall crop performance but also determines the outcome of symbiotic interactions. Another important aspect is crop rotation. This affects the comparability of different sites in a given season, but it also complicates replication of field trials, which must be conducted on different plots. Consequently, the spatial heterogeneity of soil chemical and microbial conditions makes interpreting the results difficult. All these challenges are common issues faced by researchers attempting to translate results obtained under controlled experimental conditions into real-world agricultural systems. However, this complexity reflects the reality and cannot simply be excluded from meaningful agronomic research. Consequently, field validation requires substantial financial support, long-term infrastructure, repeated trials, and a certain degree of tolerance for variable or inconclusive results. Notably, it also requires efficient cross-sectoral cooperation among scientists, agronomists, breeders and agri-food companies as well as significant farmer involvement. From the perspective of research funding and agricultural policies, long-term strategies are confronted with short-term funding schemes, publication pressure and the logistical demands of field research. Therefore, long-term field experimentation is systematically underrepresented in research programmes. As a result, some microbial-based technologies reach commercial application without sufficient multi-season and multi-location validation (Kaminsky et al. 2019). Agricultural systems exhibit considerable spatial and temporal variability, which hinders the attainment of objective and reproducible results for both plant and microbial parameters (Stoian et al. 2019;Alesso et al. 2020). Robust and standardized methodologies for evaluating microbial effects under such conditions are difficult and remain underdeveloped (O'Callaghan et al. 2022). Field trials differ fundamentally from controlled experiments in growth dynamics, stand structure, biomass accumulation, maturity and stress responses. In addition, soil heterogeneity, microclimatic variation, uneven water availability, previous management history and edge effects (among others) generate high variability within and among experimental units. Consequently, environmental heterogeneity imposes unrealistic requirements on experimental designs in terms of numbers of replicates or plot dimensions, masks differences between treatments and increases variability among replicates, thereby complicating the statistical assessment of biological effects (Ribeiro et al. 2026). In randomized field experiments, considerable variation may occur among replicates within the same treatment, even when the experimental protocol is carefully standardized (Piepho et al. 2013). Block-randomized small-plot trials illustrate these challenges. They are frequently used because they enable to reflect the effects of spatial heterogeneity with relatively low space and technology requirements. However, the small plot size may introduce other sources of variability, such as edge effects or increased pest pressure and specific technical requirements. While complex and fine-scale responses of soil microorganisms to environmental variation make randomized replicates essential, small plots often create unrealistic conditions for the collection of agronomically relevant crop parameters. Large-plot experiments with multiple assessment points across a plot may provide a more realistic representation of agricultural conditions (Henke 2000), but they also restrict feasible replicate numbers and reduce opportunities for randomization. Nevertheless, randomization remains essential for unbiased statistical inference. However, statistical validity alone does not guarantee ecological realism or agronomic predictability. Therefore, the central challenge lies in employing experimental designs that adequately capture the spatial and temporal complexity relevant to the tested technology, while minimizing the required space. Closing the ecosystemic validation gap requires more than increasing the number of field trials. It requires a fundamental redesign of the microbial technological innovation pipeline. Here, we propose replacing the linear validation approach (Figure 1A) with an iterative validation framework, in which laboratory and field research continuously feedback each other throughout the technology development (Figure 1C). Within this framework, field trials become an integral part of discovery, rather than its endpoint. This approach has the potential to promote development and implementation of specifically tailored technologies reflecting the fact that microbial interactions cannot be universally standardized across environments (Ribeiro et al. 2026). Such, à la carte technologies can serve as components of broader agroecological strategies adapted to local environmental conditions, crop systems and management practices. Molecular analyses should be incorporated into long-term, repetitive and multi-site field experiments to identify the ecosystemic drivers that determine the establishment, performance and functionality of microbial biostimulants. Likewise, field observations should continuously guide microbial strain selection, formulation development and mechanistic investigation. Therefore, variability between locations, seasons and management systems should be considered as an opportunity to define the environmental boundaries of microbial functionality, rather than merely a source of experimental uncertainty. Long-term field infrastructures, living labs and interdisciplinary collaborations among molecular biologists, microbial ecologists, field researchers, agronomists and farmers provide ideal platforms for implementing such interactive feedback between discovery and application (Kaminsky et al. 2019;O'Callaghan et al. 2022). Establishing close collaboration between companies in the agrifood sector and farmers is essential in this context (Toffolini and Jeuffroy 2022). Farmers, with their experience and 'field laboratories' must be directly involved in formulating scientific hypotheses and help guide the direction of research and experimental design.A key question is whether current regulatory frameworks are sufficiently aligned with such an iterative approach. This is particularly relevant for biological products, whose multifunctionality and contextdependent effects do not always fit into predefined regulatory categories (Matyjaszczyk 2026). Some multi-environment efficacy testing is already required within current regulatory frameworks, for example for the recognition of new varieties. More explicit regulatory requirements, extending to a broader range of products, could influence R&D practices by increasing the demand for field-based evidence. However, regulation alone cannot replace the iterative research frameworks and long-term field research needed to understand context-dependent biological performance. At the EU level, the proposed 'Food and Feed Simplification Omnibus' package aims to accelerate market access for biocontrol products. However, faster authorisation and market access alone does not bridge the ecosystemic validation gap: while it may facilitate the uptake and further testing of biological solutions, it does not itself ensure the long-term, multi-environment validation needed to understand their context-dependent performance. A complementary approach could be to introduce a provisional or temporary registration followed by final registration based on the results and evidence accumulated during a period, allowing the product to remain stably established on the market. Plant microbiome research has significantly advanced the understanding of processes and interactions in laboratory conditions, yet their validation in the agroecosystemic context has not progressed at the same pace. We argue that this imbalance constitutes an ecosystemic validation gap that represents one of the main obstacles to the reliable implementation of microbial technologies in modern agriculture. However, addressing this challenge requires a conceptual shift. Rather than treating field experiments as the final step of technology verification, they should become an integral component of the scientific discovery processes. Future progress will depend not only on understanding how microorganisms function, but also on understanding how, where, when and under which environmental conditions these functions translate into reproducible agronomic benefits. Consequently, closing the ecosystemic validation gap would be more than a methodological improvement. This requires redefining the relationship between laboratory discovery and its functionality in the field. Only through iterative integration of mechanistic biology with agronomically and ecologically realistic experimentation can microbial technologies achieve the robustness necessary for sustainable agriculture. Closing this gap will also require more agile and adaptive regulatory frameworks that recognize and accommodate the iterative validation thus accounting for the functional dependence on environmental variability inherent to biological technologies.",
+      "relevance": 3.6824343,
+      "hits": [
+        "pot experiment replication experimental unit plant microbiome"
+      ],
+      "window_days": 60,
+      "score": 8.54,
+      "published": "2026-11-04",
+      "age_days": 26,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.3389/fagro.2026.1988774"
     },
     {
       "doi": "10.9734/ijpss/2026/v38i116422",
@@ -134,14 +224,14 @@
         "Sonali Harinkhere"
       ],
       "abstract": "Soil microorganisms influence terrestrial carbon cycling by regulating the transformation, release and retention of plant-derived organic carbon. This review examines the biological and physicochemical mechanisms through which the soil microbiome contributes to soil organic carbon sequestration and considers their responses to climate change. Bacteria, fungi, archaea and other soil microorganisms decompose organic substrates, assimilate carbon into biomass and generate microbial residues that may become associated with mineral surfaces or protected within soil aggregates. Microbial carbon-use efficiency, extracellular polymeric substances, microbial necromass formation and rhizosphere interactions therefore influence the balance between carbon mineralisation and stabilisation. Temperature, drought, rewetting and altered oxygen availability can affect microbial community composition, enzyme activity and greenhouse gas fluxes, although their consequences for persistent carbon pools depend on soil and environmental conditions. The review also considers the roles of plant root exudates, mycorrhizal associations, nutrient availability and particulate and mineral-associated organic matter in carbon dynamics. Sustainable practices, including reduced tillage, cover cropping, organic amendments, biochar application and microbial inoculants, are discussed as possible approaches to improving carbon retention under suitable conditions. Metagenomics, other multi-omics methods and stable-isotope techniques offer complementary means of investigating microbial functions and carbon transformations. Overall, integrating microbial processes with soil mineralogy, climate responses and context-specific management may improve understanding of soil carbon persistence and inform climate change mitigation strategies.",
-      "relevance": 12.957254,
+      "relevance": 12.999387,
       "hits": [
         "rhizosphere microbiome drought root exudate"
       ],
       "window_days": 60,
       "score": 7.63,
       "published": "2026-11-11",
-      "age_days": 12,
+      "age_days": 19,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.9734/ijpss/2026/v38i116422"
     },
@@ -161,47 +251,40 @@
         "Zhimin Xu"
       ],
       "abstract": "Abstract Cadmium (Cd) contamination threatens food safety, yet genotype-dependent Cd accumulation at the soil–root interface remains poorly understood. We integrated physiological profiling, metabolomics, density functional theory (DFT), and 16S rRNA sequencing to compare two amaranth cultivars, Quanhong (QH, low-Cd) and Liuye (LY, high-Cd). QH showed greater shoot biomass (6.84 g/plant) and stronger Cd exclusion (root/shoot Cd: 0.12/0.08 mg/kg), whereas LY developed a larger root system (1.42 vs 0.71 g/plant) and accumulated more Cd (0.26/0.16 mg/kg). QH promoted conversion of exchangeable Cd into stable residual fractions and enriched humic-like dissolved organic matter and 9-Oxo-ODE, which showed strong predicted Cd2+ binding (−22.34 kcal/mol), supporting its potential role in Cd immobilization. QH showed stronger host-associated microbial selection, enriching Bacillus and Streptomyces associated with sulfur metabolism and thiol-mediated metal sequestration, together with greater diversity and stability of root endophytes. These findings indicate coordinated chemical and microbial regulation contributing to the low-Cd phenotype of QH.",
-      "relevance": 10.080922,
+      "relevance": 10.0431,
       "hits": [
         "host-mediated microbiome selection"
       ],
       "window_days": 60,
       "score": 7.6,
       "published": "2026-11-02",
-      "age_days": 21,
+      "age_days": 28,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1021/acs.jafc.6c12601"
     },
     {
-      "doi": "10.1186/s44375-026-00011-7",
-      "title": "Comparable temperatures but different microbiomes: long-term time series exposes seasonally divergent Baltic Sea prokaryotic communities",
-      "journal": "Ocean Microbiology",
+      "doi": "10.1016/j.crmicr.2026.100666",
+      "title": "Biases in high throughput sequencing methods affect microbial molecular ecology networks and keystone taxa identification in the Cinnamomum migao rhizosphere and phyllosphere",
+      "journal": "Current Research in Microbial Sciences",
       "authors": [
-        "Carina Bunse",
-        "Hanna Farnelid",
-        "Elin Lindehoff",
-        "Sandra Martínez-García",
-        "Emil Fridolfsson",
-        "Danilo Di Leo",
-        "Clara Pérez Martínez",
-        "Benjamin Pontiller",
-        "Markus V. Lindh",
-        "Johanna Sjöstedt",
-        "Daniel Lundin",
-        "Catherine Legrand",
-        "Jarone Pinhassi"
+        "Tao Fu",
+        "Shuang-yan Hu",
+        "Jing-zhong Chen",
+        "Qing-wen Sun",
+        "Xiao-feng Liao",
+        "Xiao-long Huang"
       ],
-      "abstract": "Abstract Marine microbiomes exhibit seasonal dynamics in many ocean regions. While we can characterize the biodiversity and composition of ocean microbiomes, we lack a systematic understanding of how environmental drivers shape the seasonal succession of marine microbes. To leverage the pronounced temporal changes in growth conditions in the temperate waters of the Baltic Sea, we here report on dynamics in the prokaryoplankton community over 13 years at the Linnaeus Microbial Observatory (LMO), focusing on both free-living (FL; 0.2–3 μm fraction) and particle-associated (PA; >3 μm fraction) prokaryotes. As expected, our analysis showed a higher diversity in the PA compared to the FL fraction and that the grand majority of 16S rRNA gene amplicon sequence variants (ASVs) were consistently rare. Yet, to an unexpected degree also a majority of the abundant ASVs transitioned into the rare biosphere over extended periods of the year. Prokaryotes in both the PA and FL fractions showed pronounced seasonal dynamics, with notable differences between the fractions from phylum down to the ASV level. Abundant ASVs were strongly correlated to several environmental drivers, including nutrient concentrations, salinity and temperature. Intriguingly, at comparable temperatures in spring and autumn (e.g. at 12 °C), the community composition was strikingly different. This highlighted that specific temperature values per se are informative, but that the trajectories of change in temperature and other environmental drivers (low to high, high to low) merit attention in ecological research. Our data suggest that the community composition of prokaryoplankton in temperate regions strongly depend on factors beyond temperature and photoperiod values, including the history of the community, the direction of environmental change, and qualitative and quantitative levels of (in)organic nutrients, as well as biotic interactions.",
-      "relevance": 9.794497,
+      "abstract": "The rhizosphere and phyllosphere microbial symbiotic interactions are crucial factors affecting plant health and productivity. How to authentically reflect the species interactions and assembly processes that shape shaping microbial communities has attracted extensive attention from ecologists. The construction of most microbial networks relies on amplicon sequencing data, neglecting both total microbial biomass and inter-domain interactions. The impacts of sequencing resolution ratio, microbial domain, and quantification methods on microbial interspecies interactions and network parameters still require further exploration. In this study, the rhizosphere and phyllosphere microbial communities of Cinnamomum migao-a rare medicinal plant in the Lauraceae family endemic to China, were annotated using amplicon, spike-in absolute amplicon, 2bRAD-M, and metagenomic sequencing. Concurrently, VOCs were extracted from the roots and leaves of C. migao through SPME and analyzed using GC-MS. Multivariate analysis was performed on the obtained dataset. Our results showed that all sequencing methods consistently revealed differences in community composition, diversity, and network structure between the rhizosphere and phyllosphere microbial communities. Furthermore, differences in community domain, sequencing resolution, and microbial quantification from sequencing technologies significantly the influenced network parameters of C. migao rhizosphere and phyllosphere microbiomes, subsequently influencing the topological identification of Zi-Pi (putative keystone taxa) within microbial co-occurrence networks. We emphasize that these identifications are based on network centrality metrics and should be considered as hypotheses for biological keystone potential, pending experimental validation. Remarkably, the VOCs in rhizosphere and phyllosphere environments showed correlations with microbial community composition and were potentially linked to microbial community assembly processes. Our findings highlight the critical importance of considering annotation resolution, quantification methods, microbial domain boundaries, and Zi-Pi (keystone taxa) identification when constructing microbial networks using different sequencing methods. This study raises higher standards for utilizing sequencing data to decipher interspecies relationships within microbial communities.",
+      "relevance": 4.8248925,
       "hits": [
         "compositional data analysis microbiome amplicon"
       ],
       "window_days": 60,
-      "score": 7.6,
-      "published": "2026-09-24",
-      "age_days": 60,
+      "score": 6.55,
+      "published": "2026-12-01",
+      "age_days": -1,
       "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.1186/s44375-026-00011-7"
+      "doi_url": "https://doi.org/10.1016/j.crmicr.2026.100666"
     },
     {
       "doi": "10.1186/s42483-026-00469-y",
@@ -221,35 +304,16 @@
         "Min Yang"
       ],
       "abstract": "Abstract Panax notoginseng is a high-value medicinal crop whose intensive cultivation is often constrained by foliar diseases, leading to greater reliance on pesticides and reduced production sustainability. Agroforestry has emerged as a promising ecological approach to cultivating medicinal plants, yet the mechanisms underlying its disease-suppressive effects remain poorly understood. In this study, we investigated how the cultivation system (agroforestry vs. open-field) affects foliar disease incidence, phyllosphere fungal community assembly, and leaf secondary metabolism in P. notoginseng . Notably, our field evaluations showed that agroforestry significantly reduced the incidence of gray mold caused by Botrytis cinerea . Fungal ITS1 amplicon sequencing revealed that agroforestry promoted a more diverse phyllosphere fungal community and reduced the relative abundance of potential pathogens, including Alternaria , Colletotrichum , and B. cinerea , compared with open-field cultivation. Ecological null model analysis further indicated that fungal community assembly in agroforestry was more strongly governed by deterministic processes, suggesting stronger environmental and host-associated selection. Integrative analysis of metabolomic and mycobiome data identified host secondary metabolites, particularly coumarins, flavonoids, and phenolic acids, as key drivers closely associated with shifts in fungal community composition. In vitro assays further demonstrated that metabolite blends extracted from agroforestry-grown plants more strongly inhibited B. cinerea growth in a dose-dependent manner. Moreover, exogenous application of the agroforestry-derived metabolite blend to open-field plants promoted the establishment of a more disease-suppressive phyllosphere fungal community and suppressed B. cinerea proliferation, providing causal evidence for the regulatory role of host metabolites in microbiome assembly. Together, these findings reveal a mechanistic link among cultivation system, host secondary metabolism, and phyllosphere microbiome assembly in P. notoginseng , and provide a basis for developing metabolite-informed strategies for sustainable disease management in medicinal crop production. Our results highlight the potential of agroforestry systems as an ecologically sound approach to disease control and underscore the importance of host metabolic traits as targets for breeding or engineering disease-suppressive microbiomes.",
-      "relevance": 4.216719,
+      "relevance": 4.2890487,
       "hits": [
         "compositional data analysis microbiome amplicon"
       ],
       "window_days": 60,
       "score": 6.54,
       "published": "2026-11-17",
-      "age_days": 6,
+      "age_days": 13,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1186/s42483-026-00469-y"
-    },
-    {
-      "doi": "10.1093/aob/mcag311",
-      "title": "Drought tightens rhizosphere networks – but where does the carbon go? A commentary on ‘Increased dependencies among plant performance traits, root exudates and the rhizosphere microbiome under drought’",
-      "journal": "Annals of Botany",
-      "authors": [
-        "Eva Kaštovská"
-      ],
-      "abstract": "",
-      "relevance": 64.538605,
-      "hits": [
-        "rhizosphere microbiome drought root exudate"
-      ],
-      "window_days": 60,
-      "score": 6.15,
-      "published": "2026-09-26",
-      "age_days": 58,
-      "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.1093/aob/mcag311"
     },
     {
       "doi": "10.1093/aob/mcag334",
@@ -261,14 +325,14 @@
         "Carla Vázquez-González"
       ],
       "abstract": "Abstract Background and Aims The soil microbiome can modulate plant resistance to insect herbivores. Research on this topic has traditionally focused on bottom-up effects of plants on insects (direct resistance). However, how soil microbiomes affect plant resistance via top-down control of insects by natural enemies (indirect resistance) remains understudied. We conducted a greenhouse experiment using Baccharis salicifolia as a model to test the effects of native soil microbiomes on (1) direct resistance against the generalist aphid Aphis gossypii and (2) indirect resistance by natural enemies. Methods We grew B. salicifolia plants in a common sterilized substrate that was either inoculated with 10 % native field soil or left uninoculated as a sterile control and performed a bioassay with the generalist aphid A. gossypii to assess direct resistance by measuring aphid performance (age at first reproduction and reproductive rate). Then, we assessed indirect resistance by excluding natural enemies and estimating effects on aphid colony size in plants growing in inoculated vs. uninoculated soil. Key Results Plants in inoculated soil exhibited a 15 % increase in growth, while aphid reproduction was reduced by 18 % compared to uninoculated soil. Moreover, soil inoculation significantly altered the strength of top-down control by natural enemies. Access to natural enemies reduced aphid colony size by 23 % in uninoculated soils but only by 11 % in inoculated soils, indicating weaker indirect resistance under soil inoculation. Conclusions We show that native microbial communities regulate plant–insect–natural enemy interactions via contrasting effects on direct and indirect resistance, underscoring the need to consider both pathways to understand microbial impacts on plant resistance.",
-      "relevance": 18.16182,
+      "relevance": 18.335377,
       "hits": [
         "sterilized soil microbiome inoculation plant growth"
       ],
       "window_days": 60,
       "score": 5.68,
       "published": "2026-10-15",
-      "age_days": 39,
+      "age_days": 46,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1093/aob/mcag334"
     },
@@ -291,37 +355,68 @@
         "Wenxiang Zhang"
       ],
       "abstract": "",
-      "relevance": 17.0027,
+      "relevance": 17.209948,
       "hits": [
         "Medicago rhizosphere microbiome"
       ],
       "window_days": 60,
       "score": 5.67,
       "published": "2026-11-01",
-      "age_days": 22,
+      "age_days": 29,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1016/j.jes.2026.105875"
     },
     {
-      "doi": "10.12972/jabng.2026.10.3.4",
-      "title": "Comparing microbial communities between gastric compartments in Hanwoo steers using 16S rRNA amplicon sequencing data",
-      "journal": "Journal of Animal Breeding and Genomics",
+      "doi": "10.3390/plants15233727",
+      "title": "Root-Applied Betaine Alleviates Drought Stress in Soybean by Modulating Carbon and Nitrogen Metabolism and Rhizosphere Functions",
+      "journal": "Plants",
       "authors": [
-        "Seung-Wan Woo",
-        "Jaemin Kim",
-        "Woncheoul Park"
+        "Liang Cao",
+        "Hang Xu",
+        "Siqi Zhang",
+        "Weiran Ma",
+        "Bin Qin",
+        "Yuxian Zhang"
       ],
-      "abstract": "Introduction: In ruminants, the rumen and abomasum differ in physicochemical conditions and harbor distinct microbial communities that affect digestion and host metabolism. 16S rRNA amplicon sequencing is a standard culture-independent method for profiling these communities, but the raw reads must undergo several bioinformatic steps before taxonomic composition and diversity can be compared between samples. This technical protocol describes a reproducible QIIME 2 and R workflow for comparing the rumen (RUM) and abomasum (ABO) microbial communities of Hanwoo steers using 16S rRNA amplicon sequencing data while accounting for the pairing between samples from the same animal. Practice: The workflow is demonstrated on paired RUM and ABO samples from 62 Hanwoo steers. It comprises primer and adapter trimming, DADA2 denoising and ASV inference, SILVA taxonomic classification, and rarefaction-based diversity estimation in QIIME 2. This is followed by paired alpha and beta diversity testing, relative abundance profiling, and differential abundance analysis in R. Summary: The protocol offers a reproducible framework for comparing microbial communities between paired sample sites. The same steps can be adapted to other paired or compartment-based microbiome comparisons and can be extended to other animal species. This is relevant to animal breeding and genomics studies in which microbiome measures are analyzed alongside traits such as feed efficiency and carcass traits.",
-      "relevance": 12.66197,
+      "abstract": "Drought stress restricts soybean growth and yield formation by affecting plant physiological metabolism and rhizosphere nutrient cycling. However, the effects of root-applied betaine on plant carbon and nitrogen metabolism and rhizosphere microbial ecology remain poorly understood. In this study, a three-year pot experiment was conducted from 2022 to 2024 using the soybean cultivar ‘Suinong 26’. Four treatments were established: well-watered control (CK), well-watered control with betaine application (CK + T), drought stress (D), and drought stress with betaine application (D + T). By integrating yield measurements, stress-related physiological traits, carbon and nitrogen metabolism, soil physicochemical properties, untargeted metabolomics, and metagenomic analyses, this study investigated the mitigating effects of root-applied betaine on drought stress in soybean. The results showed that drought stress significantly reduced soybean yield, whereas root-applied betaine increased yields under drought conditions to 3.90, 3.98, and 4.55 t ha−1 in 2022, 2023, and 2024, respectively, representing increases of 13.37%, 16.37%, and 12.90% compared with the D treatment. On day 15 of drought stress, compared with the D treatment, the D + T treatment increased the activities of superoxide dismutase, peroxidase, catalase, and ascorbate peroxidase by 6.50%, 9.46%, 35.40%, and 23.53%, respectively. Soluble sugar and proline contents increased by 35.64% and 10.44%, respectively, whereas malondialdehyde content decreased by 37.41%. Meanwhile, root-applied betaine increased the activities of sucrose phosphate synthase, sucrose synthase, glutamine synthetase, nitrate reductase, and glutamate synthase by 6.85%, 11.36%, 5.30%, 12.42%, and 15.70%, respectively. In addition, dry matter translocation and nitrogen use efficiency increased by 25.53% and 37.41%, respectively. Rhizosphere analyses indicated that root-applied betaine partially alleviated the inhibitory effects of drought on soil enzyme activities and was accompanied by changes in the composition of metabolites associated with carbohydrate, amino acid, and nitrogen metabolism, as well as in the relative abundance of microbial functional genes. In conclusion, root-applied betaine improved antioxidant defense, osmotic adjustment, and carbon and nitrogen metabolism in soybean under drought conditions. These responses were accompanied by changes in rhizosphere metabolic profiles and microbial functional potential, thereby alleviating drought-induced yield losses.",
+      "relevance": 11.993485,
       "hits": [
-        "compositional data analysis microbiome amplicon"
+        "soil water potential microbial drought pot experiment"
       ],
       "window_days": 60,
-      "score": 4.63,
-      "published": "2026-09-30",
-      "age_days": 54,
+      "score": 5.62,
+      "published": "2026-11-27",
+      "age_days": 3,
       "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.12972/jabng.2026.10.3.4"
+      "doi_url": "https://doi.org/10.3390/plants15233727"
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1962117",
+      "title": "Responses of cut-lily quality and rhizosphere soil microecology to different microbial inoculants",
+      "journal": "Frontiers in Microbiology",
+      "authors": [
+        "Yingdong Yang",
+        "Lihong Zhou",
+        "Ruiqi Zhang",
+        "Xinying Hu",
+        "Weidong Wang",
+        "Xueyan Li",
+        "Yiguang Bai",
+        "Muhammad Irfan",
+        "Yijun Chen",
+        "Lijing Chen"
+      ],
+      "abstract": "Continuous cropping obstacles and soil-borne diseases have long constrained the development of the cut lily industry, and microbial inoculants have become an important tool for achieving green production. To screen for efficient inoculants suitable for cut lily and to reveal the mechanisms of action, this study used the dominant cultivar ‘Siberia’ ( Lilium ‘Siberia’) as material and conducted a field experiment under solar greenhouse conditions in Lingyuan, Liaoning Province, using three commercial microbial inoculants: Treatment A (Shentai Trichoderma combination, containing Trichoderma harzianum and its metabolites), Treatment B (Moon composite inoculant, containing Trichoderma , Purpureocillium lilacinum , Bacillus subtilis , etc.), and Treatment C (Fengde composite inoculant, mainly Bacillus subtilis ). The study systematically measured lily growth and commercial traits, soil physicochemical properties, and rhizosphere microbial community structure, and analyzed the linkage mechanism of “inoculant—soil physicochemical properties—rhizosphere microbial community—comprehensive lily quality.” The results showed that Treatment A (Shentai Trichoderma combination) had the best comprehensive effect, significantly increasing plant height, stem diameter, and green leaf rate, and reducing leaf yellowing and abscission index. At the same time, it significantly increased soil total nitrogen, total phosphorus, available nitrogen, and organic matter content, and optimized the rhizosphere microecological environment. Further microbial community analysis indicated that Treatment A specifically enriched putatively beneficial taxa such as Pseudomonas and Streptomyces , and functional fungi such as Trichoderma and Mucor , while reducing the relative abundance of potentially pathogenic taxa such as Fusarium and Rhizoctonia . It also increased the modularity and proportion of positive correlations in the bacterial-fungal co-occurrence network, forming a stable growth-promoting and disease-resistant functional module. This study clarifies the core effects of the Trichoderma -based inoculant on lily growth, soil improvement, and rhizosphere microecological regulation, suggests a mechanism by which it synergistically improves cut lily quality and stress resistance through optimizing soil nutrients and reshaping microbial community structure, identifies a promising inoculant formulation with potential for green lily production, and provides a theoretical basis and technical support for the sustainable development of the cut lily industry.",
+      "relevance": 11.406896,
+      "hits": [
+        "stress combination plant rhizosphere"
+      ],
+      "window_days": 60,
+      "score": 5.61,
+      "published": "2026-10-06",
+      "age_days": 55,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.3389/fmicb.2026.1962117"
     },
     {
       "doi": "10.1038/s41564-026-02499-w",
@@ -350,14 +445,14 @@
         "Eric Kemen"
       ],
       "abstract": "Abstract Microbiome homeostasis is crucial for host health and ecosystem function, yet the molecular and ecological mechanisms underlying community assembly and stability remain elusive. Here we uncover a conserved yeast–oomycete association that promotes their coexistence in the leaf microbiome. Using a continental-scale microbiome survey, we identified an asymmetric mutualistic interaction between two eukaryotic hub microbes: the yeast Dioszegia hungarica and the obligate oomycete Albugo laibachii . We show that Dioszegia facilitates Albugo colonization by supplying thiamine via a dedicated membrane permease, alleviating Albugo ’s auxotrophy. Genomic and transcriptomic analyses indicate that natural selection has acted on thiamine production in Dioszegia , shaping this metabolic complementation. In planta assays further suggest that Albugo presence supports Dioszegia persistence under glasshouse conditions. Our study illustrates how the evolution of nutrient cross-feeding mediates microbial coexistence and microbiome stability. Targeting microbial nutrient flows offers new strategies for engineering microbiomes and enhancing plant resilience in natural and agricultural systems.",
-      "relevance": 11.919725,
+      "relevance": 11.8557005,
       "hits": [
         "host-mediated microbiome selection"
       ],
       "window_days": 60,
       "score": 4.62,
       "published": "2026-10-05",
-      "age_days": 49,
+      "age_days": 56,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1038/s41564-026-02499-w"
     },
@@ -371,44 +466,66 @@
         "Marta Robledo"
       ],
       "abstract": "Abstract Beneficial plant-microbe interactions are fundamental to plant nutrition, growth, stress tolerance, and disease resistance. Unlike plant genetic material, microorganisms are not transmitted as part of the plant genome, but may be carried across plant generations through seed-mediated transmission. However, the mechanisms by which microbial associations persist across generations remain unresolved. In this review, we examine the emerging evidence that seeds function not only as reproductive structures, but also as reservoirs of microorganisms that may facilitate the maintenance and transmission of selected microbial partners. We synthesize current knowledge of seed microbiome diversity, ecological functions and assembly processes, highlighting the roles of maternal, floral, pollen-mediated and environmental transmission, together with host selection and microbial interactions. We then evaluate evidence that seed-borne microorganisms contribute to plant microbiome assembly, and may support the multigenerational persistence of beneficial taxa. Using wheat as a model system, we explore how domestication and host genetic control have shaped microbial communities, assess evidence for recurring seed-borne presence of specific bacterial taxa, propose a candidate meta-core of wheat seed bacteria based on taxa repeatedly detected across independent studies, and highlight Pantoea as a candidate lineage showing evidence of within-generation persistence and multigenerational transmission across generations. Finally, we discuss the conceptual and methodological challenges that currently limit our understanding of microbiome inheritance as a general biological principle, and explore how this knowledge may guide future microbiome-assisted crop improvement. Together, these findings position seeds as key ecological and evolutionary hubs through which beneficial plant-microbe interactions may persist and potentially be inherited across generations.",
-      "relevance": 10.93911,
+      "relevance": 11.004749,
       "hits": [
         "host-mediated microbiome selection"
       ],
       "window_days": 60,
       "score": 4.61,
       "published": "2026-10-08",
-      "age_days": 46,
+      "age_days": 53,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1093/jxb/erag499"
     },
     {
-      "doi": "10.1007/s11306-026-02540-3",
-      "title": "Exploratory integrative analysis of infant gut microbiome and metabolome suggests diet- and microbiome-derived metabolites associated with childhood asthma",
-      "journal": "Metabolomics",
+      "doi": "10.1038/s42003-026-11347-w",
+      "title": "Strain-resolved HiFi assemblies reveal seep microbiome adaptive divergence and interactions with viruses",
+      "journal": "Communications Biology",
       "authors": [
-        "Kedir N. Turi",
-        "Xiliu Wu",
-        "Yajing Li",
-        "Christian Rosas-Salazar",
-        "Tebeb Gebretsadik",
-        "Meghan H. Shilts",
-        "Suman R. Das",
-        "James Gern",
-        "Yaomin Xu",
-        "Tina V. Hartert"
+        "Hai-Li Ran",
+        "Ming Yang",
+        "Zhi-Heng Zhou",
+        "Ji-Wei Li",
+        "Pei-Yuan Qian",
+        "Zhaoming Gao"
       ],
-      "abstract": "Abstract Background Early-life gut microbiome composition has been linked to childhood asthma risk, but the metabolic pathways underlying this association remain unclear. Objective To integrate infant gut microbiome and metabolome data to identify pathways associated with asthma risk. Methods Participants were from the INSPIRE birth cohort with early infancy 16S rRNA microbiome data (n=402), urinary metabolomics (n=199), and stool metabolomics (n=58). Overlapping datasets included 89 (urine) and 58 (stool) infants. Current asthma at age 6 was assessed by validated questionnaires. Nested sparse partial least squares discriminant analysis prioritized metabolites and amplicon sequence variants (ASVs) feature selection, followed by Spearman rank correlations to evaluate metabolite-microbiome associations with Bonferroni correction. Results Several significant correlations were identified in associations between the stool microbiome and metabolites, primarily involving lipid-related metabolites and microbiome taxa such as Staphylococcus sp. (unclassified) , Enterobacteriaceae sp. (unclassified) , Veillonella sp. (unclassified) , Thomasclavelia ramosa , Bacteroides sp.(unclassified), and Clostridium innocuum group. The correlations between stool microbiome and urine metabolites were weak. Many associated metabolites are likely diet-derived, with microbiome co-metabolising. Conclusion Exploratory microbiome-metabolite correlations suggest diet-related metabolites may link the infant gut environment to later asthma risk.",
-      "relevance": 14.636413,
+      "abstract": "While seep-associated microbes have been broadly characterized, their strain-level genomic divergence, adaptive evolution, and virus – host interactions remain largely obscured. Here we employ HiFi sequencing to investigate microbial diversity in Haima cold-seep sediments. We recover 214 complete and 79 high-quality single-contig microbial genomes. This dataset comprises 191 species, 46 of which exhibit strain-level diversity. Anaerobic methane-oxidizing archaea (ANMEs) that act as the primary marine methane sink are specifically investigated, and the ANME-1b lineage shows substantial intra-species genetic and functional diversity. Evolutionary analyses indicate that ANME-1b is under purifying selection and harbors an open pangenome potentially mediated by mobile genetic elements. We identify 18,594 viral operational taxonomic units, including nine putatively novel viral families associated with ANMEs. Extensive gene exchange between these viruses and ANME hosts may contribute to genetic divergence among ANME populations. These results provide a critical strain-level genome dataset, which facilitates illuminating their genomic and functional divergence and the driving forces that govern them.",
+      "relevance": 8.354882,
       "hits": [
-        "compositional data analysis microbiome amplicon"
+        "host-mediated microbiome selection"
       ],
       "window_days": 60,
-      "score": 3.65,
-      "published": "2026-09-27",
-      "age_days": 57,
+      "score": 4.58,
+      "published": "2026-11-23",
+      "age_days": 7,
       "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.1007/s11306-026-02540-3"
+      "doi_url": "https://doi.org/10.1038/s42003-026-11347-w"
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1962118",
+      "title": "Trichoderma ghanense N28-driven reprogramming of transcriptional and metabolic networks enhances vegetative growth and salinity tolerance in Reaumuria soongorica seedlings",
+      "journal": "Frontiers in Microbiology",
+      "authors": [
+        "Bingbing Tan",
+        "Peifang Chong",
+        "Peiqi Zhang",
+        "Xiaoxiao Yang",
+        "De Zhang",
+        "Yuan Liu",
+        "Ochir Ariunaa",
+        "Davaa Munkhtseseg"
+      ],
+      "abstract": "Soil salinization is a global ecological problem that seriously restricts vegetation restoration and the stability of desert ecosystems in arid and semi-arid regions. Plant growth-promoting fungi (PGPF) play an important role in improving saline–alkali soils and enhancing the salt tolerance of plants. Reaumuria soongorica is a dominant constructive shrub in the salinized deserts of northwest China. However, the exploration of rhizosphere PGPF associated with R. soongorica , together with the functional verification of these fungi and the regulatory mechanisms by which they mediate salt tolerance, has been rarely reported. In this study, the strain Trichoderma ghanense N28 was isolated from the rhizosphere soil of R. soongorica . A pot experiment under 400 mM NaCl treatment simulating salt-stressed habitat conditions was conducted in combination with multi-omics approaches to systematically elucidate the regulatory effects and molecular mechanisms of N28 on the growth and salt tolerance of R. soongorica seedlings under salt stress. Inoculation with N28 effectively alleviated salt-induced damage and promoted seedling growth by coordinately regulating ion balance, photosynthetic performance, osmotic adjustment, and antioxidant defense, thereby mitigating oxidative stress. N28 enhanced the salt tolerance of R. soongorica and promoted biomass accumulation through the coordinated regulation of plant antioxidant pathways, secondary metabolism, and the photosynthetic system. Verified in pot experiments, this strain is a promising candidate inoculant for seedling propagation and nursery cultivation of R. soongorica , providing a feasible microbial inoculation scheme for improving the salt tolerance of desert plant seedlings at the seedling stage, and offering a strain reserve and technical support for subsequent inoculation trials under natural vegetation restoration scenarios.",
+      "relevance": 4.8407564,
+      "hits": [
+        "stress combination plant rhizosphere"
+      ],
+      "window_days": 60,
+      "score": 4.55,
+      "published": "2026-11-26",
+      "age_days": 4,
+      "crossref_type": "journal-article",
+      "doi_url": "https://doi.org/10.3389/fmicb.2026.1962118"
     },
     {
       "doi": "10.1128/spectrum.01263-26",
@@ -421,107 +538,37 @@
         "Yinglin Li"
       ],
       "abstract": "ABSTRACT In the publicly available MicroNAV cohort, baseline diversity analyses did not distinguish patients who developed ventilator-associated pneumonia (VAP) from non-VAP patients, leaving it unresolved whether community-state structure contains risk information. In an independent secondary analysis, we reprocessed raw 16S rRNA gene sequencing data from bronchoalveolar lavage samples using DADA2 exact amplicon sequence variant inference and decontam quality control, and analyzed 75 at-risk mechanically ventilated patients with paired longitudinal sampling (40 VAP and 35 non-VAP). No baseline genus distinguished future VAP from non-VAP by DESeq2 or MaAsLin3 after adjustment for sex and Glasgow Coma Scale (all adjusted P > 0.05). Dirichlet multinomial mixture modeling identified three community state types (CSTs) with distinct ecological profiles. In cause-specific Cox regression, CST1, a high-burden, oral-associated state, was associated with higher VAP hazard than CST2, a low-burden, diverse state (hazard ratio, 2.85; 95% CI, 1.15–7.02, P = 0.023; Gray’s test, P = 0.042). Adding CST to a burden-only model improved fit (likelihood-ratio test, P = 0.041), whereas pathogen species cultured at VAP onset did not differ by baseline CST (simulated Fisher’s exact test, P = 0.98). During ventilation, 12 oral-associated genera declined while total bacterial burden remained stable (linear mixed model, P = 0.66), but the association between commensal loss and subsequent VAP was not consistent across abundance scales. Baseline IL-1β and TNF-α concentrations were explained primarily by bacterial burden rather than community composition. These findings suggest that baseline lower-airway ecological states capture VAP susceptibility information not resolved by single-taxon, diversity, or burden-only analyses. IMPORTANCE In mechanically ventilated ICU patients without pulmonary infection at baseline, the early lower-airway ecosystem may contain information about subsequent ventilator-associated pneumonia (VAP) susceptibility. In this independent reanalysis of the public MicroNAV cohort, baseline lower-airway communities classified by Dirichlet multinomial mixture modeling resolved into ecological states with different subsequent VAP risk, while individual genera, bacterial burden alone, and the eventual cultured pathogen did not explain the signal. Mechanical ventilation produced shared community restructuring: oral-associated genera declined and other taxa expanded, yet total bacterial burden remained stable, indicating ecological replacement rather than bacterial clearance. This restructuring was not consistently VAP-specific, and apparent community state type-dependent differences in declining-genus loss partly reflected different starting proportions. Together, these findings extend the original cohort by separating starting state heterogeneity from ventilation-associated restructuring. They suggest that initially noninfected ventilated airways represent distinct host-microbial terrains that may differ in vulnerability to pneumonia.",
-      "relevance": 8.892438,
+      "relevance": 8.905939,
       "hits": [
         "compositional data analysis microbiome amplicon"
       ],
       "window_days": 60,
       "score": 3.59,
       "published": "2026-11-03",
-      "age_days": 20,
+      "age_days": 27,
       "crossref_type": "journal-article",
       "doi_url": "https://doi.org/10.1128/spectrum.01263-26"
     },
     {
-      "doi": "10.3390/microorganisms14112515",
-      "title": "Engineering Plant Microbiomes for Enhanced Growth and Stress Resilience",
-      "journal": "Microorganisms",
+      "doi": "10.1016/j.rhisph.2026.101494",
+      "title": "Harnessing the wheat rhizosphere microbiome: Decoding microbial interactions for soil health and sustainable crop productivity",
+      "journal": "Rhizosphere",
       "authors": [
-        "Ajay Kumar",
-        "Amit Kaushik",
-        "Abha Pandey",
-        "Deepankar Sharma",
-        "Niharika Bharti",
-        "Mahaswetta Saikia",
-        "Vivek Kumar Gaur",
-        "Manoj Kumar Solanki",
-        "Vijay Kumar",
-        "Supriya Srivastava"
+        "Love Kumar Singh",
+        "M. Kumari",
+        "V. Choudhary"
       ],
-      "abstract": "Plants are associated with diverse microbial communities that play a crucial role in plant growth promotion and improving stability under stress conditions. Microbiome engineering involves the targeted manipulation, recruitment, and optimization of plant-associated microbial communities to enhance plant performance. However, the effectiveness of microbiome engineering can vary with plant genotype, environmental conditions, microbial composition, and the stability of introduced or selected communities. This review paper summarizes emerging strategies for plant microbiome engineering, including synthetic microbial consortia (SynComs) and host-mediated microbiome selection. SynCom approaches involve the rational assembly of selected microbial strains at the community scale, whereas host-mediated engineering uses plant–microbiome interactions and host genetic variation to enrich beneficial microbial communities. Evidence suggests that combining complementary microbial functions with host-mediated selection may improve microbiome establishment and functional consistency; however, translating these benefits into reliable field performance remains challenging because of context-dependent microbial interactions, competition with resident communities, and limited long-term persistence. Furthermore, this review also discusses omics technologies, including metagenomics, metabolomics, and transcriptomics, which facilitate the identification of functional microbial traits and plant–microbe interactions. Artificial intelligence and machine learning provide complementary tools for microbiome prediction and targeted intervention design. However, their predictive reliability depends on representative datasets, robust validation, and integration of environmental and biological variables. The review highlights that successful microbiome engineering requires a shift from microbial community assembly alone toward functionally validated, ecologically stable, and field-tested strategies. Integrating microbiome engineering with multi-omics, AI-driven prediction, and precision agriculture could support more predictable, resilient, and sustainable crop production.",
-      "relevance": 15.463937,
+      "abstract": "",
+      "relevance": 9.77372,
       "hits": [
         "host-mediated microbiome selection"
       ],
       "window_days": 60,
-      "score": 2.65,
-      "published": "2026-11-02",
-      "age_days": 21,
+      "score": 1.6,
+      "published": "2026-12-01",
+      "age_days": -1,
       "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.3390/microorganisms14112515"
-    },
-    {
-      "doi": "10.1038/s41564-026-02482-5",
-      "title": "Phylogeny-agnostic strain-level prediction of phage–host interactions from genomes using machine learning",
-      "journal": "Nature Microbiology",
-      "authors": [
-        "Avery J. C. Noonan",
-        "Lucas Moriniere",
-        "Edwin O. Rivera-López",
-        "Krish Patel",
-        "Melina Pena",
-        "Madeline Svab",
-        "Alexey Kazakov",
-        "Adam Deutschbauer",
-        "Edward G. Dudley",
-        "Vivek K. Mutalik",
-        "Adam P. Arkin"
-      ],
-      "abstract": "Bacteriophages offer promising alternatives to antibiotics for treating drug-resistant infections and engineering microbiomes, but applications are limited by challenges related to selection of phages infecting specific bacterial strains. Here we present a phylogeny-agnostic machine-learning framework predicting strain-level phage-host interactions across diverse bacterial genera from genome sequences alone. Systematically optimizing the workflow over 13.2 million training runs across six datasets (115,037 interactions, 949 bacterial strains, 518 phages), we achieved performance matching species-specific methods (AUROC 0.67-0.94) while eliminating phylogenetic constraints. Experimental validation of 1,240 predicted E. coli phage-host interactions confirmed generalizability (AUROC 0.84), while genome-wide RB-TnSeq screens verified that 68.6% of experimentally identified infection mediators were captured computationally. Model-guided cocktail design achieved up to 97.5% bacterial coverage with five phages, and up to a 3.1-fold improvement in single-phage selection over promiscuity-based selection. This platform enables rational phage-therapy design and precision microbiome engineering with applications across clinical, agricultural and industrial contexts.",
-      "relevance": 9.141991,
-      "hits": [
-        "host-mediated microbiome selection"
-      ],
-      "window_days": 60,
-      "score": 1.59,
-      "published": "2026-09-29",
-      "age_days": 55,
-      "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.1038/s41564-026-02482-5"
-    },
-    {
-      "doi": "10.1038/s41598-026-76828-8",
-      "title": "A prescription-computable pharmaco-ecological exposure score for predicted drug-induced gut-microbiome disturbance and its association with heart failure in chronic kidney disease",
-      "journal": "Scientific Reports",
-      "authors": [
-        "Kohei Fukuoka",
-        "Yuya Yoshida",
-        "Yuika Uehara",
-        "Sho Sakagami",
-        "Ryotaro Tsukamoto",
-        "Shimpei Kawano",
-        "Riko Kawabe",
-        "Maho Satake",
-        "Tomohito Tanihara",
-        "Kengo Hamamura",
-        "Kouta Mayanagi",
-        "Ken Yoshii",
-        "Daiki Watanabe",
-        "Jun Kunisawa",
-        "Shigehiro Ohdo",
-        "Naoya Matsunaga"
-      ],
-      "abstract": "Polypharmacy is pervasive in chronic kidney disease (CKD); however, the cumulative burden of non-antibiotic drugs on the gut microbiota is not captured by host-centric medication indices and is rarely measurable at scale. We developed the cumulative disturbance score (CDS), a prescription-computable exposure metric that scores the predicted drug-induced disturbance of 40 core gut taxa, integrating in vitro growth-inhibition data for 1,197 drugs with duration-weighted prescription records. In 179,591 patients with incident CKD, a higher CDS for a core taxon was associated with incident heart failure in weighted Cox models. Using the internally estimated polypharmacy (≥ 8 drugs) hazard ratio 1.228 as the selection rule, four taxa were prioritized ( Bacteroides fragilis enterotoxigenic, Eggerthella lenta , Bacteroides vulgatus , and Bacteroides uniformis ; 1.262–1.286), whereas a negative-control taxon was null. Taxon-level effects are not separately identified, the scores deriving from shared prescription histories. Whether the association reflects microbial mediation or residual confounding by disease severity cannot be determined without microbiome measurement. Empirical calibration against 15 negative-control outcomes attenuated the estimates to 1.111–1.157. Chronically prescribed cardiovascular and gastrointestinal agents contributed most for Bacteroides taxa, antibacterials for E. lenta . CDS is a prescription-level exposure indicator instead of a microbiome measurement: a scalable pharmaco-ecological index for prioritizing drug–microbiome risks, applied here to heart failure in CKD.",
-      "relevance": 8.625633,
-      "hits": [
-        "host-mediated microbiome selection"
-      ],
-      "window_days": 60,
-      "score": 1.59,
-      "published": "2026-10-23",
-      "age_days": 31,
-      "crossref_type": "journal-article",
-      "doi_url": "https://doi.org/10.1038/s41598-026-76828-8"
+      "doi_url": "https://doi.org/10.1016/j.rhisph.2026.101494"
     }
   ]
 }
