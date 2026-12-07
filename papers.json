@@ -220,6 +220,26 @@
       "summary": "This is a three year pot experiment on soybean with four treatments: well watered, well watered plus root applied betaine, drought, and drought plus betaine. Under drought, betaine raised yield by 13 to 16 percent across the three years. It also raised antioxidant enzyme activity, soluble sugar and proline, and lowered malondialdehyde, alongside higher sucrose and nitrogen metabolism enzyme activity and better nitrogen use efficiency. In the rhizosphere, betaine partly reversed the drop in soil enzyme activity caused by drought and was linked to shifts in carbohydrate, amino acid and nitrogen related metabolites and in the abundance of bacterial functional genes measured by metagenomics. The authors conclude that root applied betaine eases soybean drought stress through coordinated plant physiology and rhizosphere metabolic and functional changes.",
       "why": "This paper gives you a concrete case of a root applied compound changing rhizosphere chemistry and bacterial functional potential together with plant physiology under drought, close to what you are resolving for your water treatments. It shows that pairing soil enzyme assays and metagenomic gene profiling with plant physiological measures can reveal a coordinated drought response, a useful comparison alongside your 16S amplicon and hyperspectral data when you ask how a stressed plant changes what it releases from its roots and how the bacteria answer. The repeated three year pot design with four crossed treatments is also a reference for structuring your transfer cycles with pot as the unit, relevant to your mixed model chapter on pot versus plant. It reminds you that drought effects on rhizosphere function show up in enzyme activity and gene abundance, not diversity metrics alone.",
       "added_by": "routine"
+    },
+    {
+      "week": "2026-12-07",
+      "title": "Compartment-Specific Bacterial Communities and Their Functional Potential in the Desert Plant Citrullus colocynthis",
+      "authors": "Khadija Ait Si Mhand, Salma Mouhib, Nabil Radouane, Imad Khatour, Fatima-Zahra Aliyat, Mohamed Hijri",
+      "journal": "Microbial Ecology",
+      "year": 2026,
+      "published": "2026-10-16",
+      "doi": "10.1007/s00248-026-02905-0",
+      "tags": [
+        "rhizosphere ecology",
+        "host-mediated selection",
+        "drought adaptation",
+        "16s rrna amplicon",
+        "desert plant microbiome"
+      ],
+      "read_minutes": 12,
+      "summary": "This study profiles the bacteria living in Citrullus colocynthis, a desert melon relative growing wild in semi-arid Morocco, across its foliar tissue, roots and rhizosphere soil. The authors combined 16S rRNA amplicon sequencing with culture-dependent isolation and genome-informed functional profiling of the isolates they recovered. Bacterial diversity was highest in the rhizosphere soil and dropped off in roots and then leaves, and each compartment was enriched for different bacterial families linked to colonization, nutrient cycling or stress tolerance. Soil chemistry explained only part of the compositional differences between compartments, leaving a share of the pattern attributable to the plant's own selection of its bacteria. Cultured isolates, mostly Achromobacter, Pseudomonas and Glutamicibacter, carried genes for osmoprotection, stress tolerance, nutrient acquisition and growth promotion.",
+      "why": "This gives you a template for a question your own data can answer: how much of the compositional difference between your water-availability treatments is soil chemistry versus the plant itself selecting its bacteria. You can run the same kind of variance partitioning on your 16S data, soil physicochemical measurements and your drought regimes to put a number on host-mediated selection rather than just asserting it. The genomic trait list from their isolates, osmoprotection and stress tolerance genes, also gives you concrete functions to look for among the bacteria that persist across your transfer cycles under drought, which speaks directly to your question of whether persisting taxa carry a measurable, mechanistically plausible effect rather than just surviving by chance.",
+      "added_by": "routine"
     }
   ],
   "classics": [
