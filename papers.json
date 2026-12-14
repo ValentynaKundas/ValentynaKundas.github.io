@@ -240,6 +240,26 @@
       "summary": "This study profiles the bacteria living in Citrullus colocynthis, a desert melon relative growing wild in semi-arid Morocco, across its foliar tissue, roots and rhizosphere soil. The authors combined 16S rRNA amplicon sequencing with culture-dependent isolation and genome-informed functional profiling of the isolates they recovered. Bacterial diversity was highest in the rhizosphere soil and dropped off in roots and then leaves, and each compartment was enriched for different bacterial families linked to colonization, nutrient cycling or stress tolerance. Soil chemistry explained only part of the compositional differences between compartments, leaving a share of the pattern attributable to the plant's own selection of its bacteria. Cultured isolates, mostly Achromobacter, Pseudomonas and Glutamicibacter, carried genes for osmoprotection, stress tolerance, nutrient acquisition and growth promotion.",
       "why": "This gives you a template for a question your own data can answer: how much of the compositional difference between your water-availability treatments is soil chemistry versus the plant itself selecting its bacteria. You can run the same kind of variance partitioning on your 16S data, soil physicochemical measurements and your drought regimes to put a number on host-mediated selection rather than just asserting it. The genomic trait list from their isolates, osmoprotection and stress tolerance genes, also gives you concrete functions to look for among the bacteria that persist across your transfer cycles under drought, which speaks directly to your question of whether persisting taxa carry a measurable, mechanistically plausible effect rather than just surviving by chance.",
       "added_by": "routine"
+    },
+    {
+      "week": "2026-12-14",
+      "title": "Rapid adaptation via host standing genetic variation, not microbiome-mediated evolution",
+      "authors": "René S Shahmohamadloo, Amir R Gabidulin, Ellie R Andrews, Seth M Rudman",
+      "journal": "Evolution",
+      "year": 2026,
+      "published": "2026-12-12",
+      "doi": "10.1093/evolut/qpag215",
+      "tags": [
+        "microbiome heritability",
+        "drift versus selection",
+        "experimental evolution",
+        "host-mediated selection",
+        "microbiome transplant"
+      ],
+      "read_minutes": 11,
+      "summary": "This study tests whether a host's microbiome can supply the heritable variation that drives rapid adaptation, using a field insecticide resistance experiment in Drosophila melanogaster. Independent fly populations evolved resistance quickly, while sublethal traits changed more slowly, and insecticide exposure shifted the flies' microbiome composition, with resistant populations carrying fewer core bacteria. By raising flies without any microbiome and by transplanting microbiomes between resistant and susceptible lines, the authors showed that resistance tracked the host's own genetic variation, not the microbiome. The microbiome still mattered, but as a buffer: it cryptically offset a slower development rate that evolved alongside resistance, rather than supplying the heritable variation that selection acted on.",
+      "why": "Your iterative selection experiment assumes that transferring the microbiome across generations under water and light stress produces a change in the microbiome itself that you can attribute to selection rather than drift. This paper gives a worked example of how to test that assumption: axenic flies plus reciprocal microbiome transplants let the authors separate host genetic adaptation from microbiome mediated adaptation, and show the microbiome can still shape a phenotype even when it is not the thing selection acted on. For your thesis chapter on heritability of the selected microbiome, this is a template for the control you would want, a transplant or near axenic comparison, before you claim that bacteria persisting across your transfer cycles are doing more than cryptically buffering a plant response that your water and light treatments already produced.",
+      "added_by": "routine"
     }
   ],
   "classics": [
