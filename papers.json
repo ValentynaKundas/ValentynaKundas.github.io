@@ -260,6 +260,26 @@
       "summary": "This study tests whether a host's microbiome can supply the heritable variation that drives rapid adaptation, using a field insecticide resistance experiment in Drosophila melanogaster. Independent fly populations evolved resistance quickly, while sublethal traits changed more slowly, and insecticide exposure shifted the flies' microbiome composition, with resistant populations carrying fewer core bacteria. By raising flies without any microbiome and by transplanting microbiomes between resistant and susceptible lines, the authors showed that resistance tracked the host's own genetic variation, not the microbiome. The microbiome still mattered, but as a buffer: it cryptically offset a slower development rate that evolved alongside resistance, rather than supplying the heritable variation that selection acted on.",
       "why": "Your iterative selection experiment assumes that transferring the microbiome across generations under water and light stress produces a change in the microbiome itself that you can attribute to selection rather than drift. This paper gives a worked example of how to test that assumption: axenic flies plus reciprocal microbiome transplants let the authors separate host genetic adaptation from microbiome mediated adaptation, and show the microbiome can still shape a phenotype even when it is not the thing selection acted on. For your thesis chapter on heritability of the selected microbiome, this is a template for the control you would want, a transplant or near axenic comparison, before you claim that bacteria persisting across your transfer cycles are doing more than cryptically buffering a plant response that your water and light treatments already produced.",
       "added_by": "routine"
+    },
+    {
+      "week": "2026-12-21",
+      "title": "Pathogen-Driven Ecological Filtering Promotes Deterministic Enrichment of Sphingomonas for Suppression of Gymnosporangium yamadae in the Juniper Phyllosphere",
+      "authors": "Yonghua Zhang, Qianran Xu, Longfei Hao, Bin Cao, Siqi Tao",
+      "journal": "Plant, Cell & Environment",
+      "year": 2026,
+      "published": "2026-12-10",
+      "doi": "10.1111/pce.71117",
+      "tags": [
+        "ecological filtering",
+        "null models",
+        "stochastic vs deterministic",
+        "phyllosphere microbiome",
+        "disease suppression"
+      ],
+      "read_minutes": 12,
+      "summary": "This study uses time-series 16S and ITS amplicon sequencing, ecological null models, and phylogenetic bin-based analysis to track how bacteria and fungi in the Juniperus chinensis phyllosphere change as rust disease, caused by the fungus Gymnosporangium yamadae, progresses. As infection advanced, bacterial community assembly shifted from mostly stochastic processes toward deterministic ecological filtering, with homogeneous selection becoming the dominant force shaping the microbiome. One bacterium, Sphingomonas, was consistently enriched during disease progression and carried the phylogenetic signature of this homogeneous selection. When the authors isolated Sphingomonas strains and tested them directly against the pathogen, the strains reduced viability of its teliospores, supporting a real disease-suppressive function rather than a correlation with disease stage alone.",
+      "why": "Your transfer-cycle design assumes water and light stress push your alfalfa rhizosphere microbiome toward a more deterministic, selected state, but PCoA and PERMANOVA on composition alone do not tell you whether a shift is selection or drift. This paper's ecological null model approach gives you a concrete analysis for your own cycle by cycle 16S data: classify each transition as stochastic or deterministic and test whether combined water and light stress raises homogeneous selection more than either stress alone, which speaks directly to your first question about whether combined stress is predictable from single factor experiments. The paper's second move, isolating the enriched bacterium and testing it directly, is the template your causality chapter needs. Persistence across cycles is not evidence of effect alone, you need an isolate and a functional assay before claiming a recovered bacterium actually helps alfalfa.",
+      "added_by": "routine"
     }
   ],
   "classics": [
